@@ -1,0 +1,36 @@
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+credentials*
+.aws/
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Data (too large for git)
+*.db
+*.sqlite
+*.parquet
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Local generated data
+local_data/
+*.duckdb

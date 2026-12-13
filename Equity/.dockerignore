@@ -1,0 +1,10 @@
+.git
+.venv
+local_data
+data
+reports
+terraform
+**/__pycache__
+*.parquet
+*.db
+*.duckdb

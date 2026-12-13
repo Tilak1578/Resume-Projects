@@ -1,0 +1,76 @@
+name: Equity CI
+
+on:
+  push:
+    branches: [main]
+    paths: ["Equity/**", ".github/workflows/equity-ci.yml"]
+  pull_request:
+    paths: ["Equity/**", ".github/workflows/equity-ci.yml"]
+
+defaults:
+  run:
+    working-directory: Equity
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      - name: Lint (real errors only)
+        run: ruff check --select E9,F63,F7,F82 src tests glue_jobs
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - name: Unit tests
+        run: pytest tests --ignore=tests/test_validate.py -q
+      - name: Data-quality tests
+        run: pytest tests/test_validate.py -q
+
+  terraform:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Equity/terraform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform fmt -check -recursive
+      - run: terraform init -backend=false
+      - run: terraform validate
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f docker/mcp.Dockerfile -t nifty500-mcp .
+      - run: docker build -f docker/consumer.Dockerfile -t nifty500-consumer .
+
+  report:
+    needs: [lint, tests, terraform, docker]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Write summary
+        run: |
+          {
+            echo "## CI report"
+            echo "| Job | Result |"
+            echo "|---|---|"
+            echo "| lint | ${{ needs.lint.result }} |"
+            echo "| tests | ${{ needs.tests.result }} |"
+            echo "| terraform | ${{ needs.terraform.result }} |"
+            echo "| docker | ${{ needs.docker.result }} |"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Fail if any job failed
+        if: contains(needs.*.result, 'failure')
+        run: exit 1
