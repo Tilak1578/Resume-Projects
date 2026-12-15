@@ -32,9 +32,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt pytest
       - name: Unit tests
-        run: pytest tests --ignore=tests/test_validate.py -q
+        run: python -m pytest tests --ignore=tests/test_validate.py -q
       - name: Data-quality tests
-        run: pytest tests/test_validate.py -q
+        run: python -m pytest tests/test_validate.py -q
 
   eval:
     runs-on: ubuntu-latest
