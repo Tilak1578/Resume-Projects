@@ -34,3 +34,6 @@ Thumbs.db
 # Local generated data
 local_data/
 *.duckdb
+
+!tests/fixtures/
+!tests/fixtures/mcp_data/*.parquet

@@ -1,0 +1,2275 @@
+[
+ {
+  "id": "metric-001",
+  "kind": "metric",
+  "question": "What is the daily return for SRF (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "SRF",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "SRF",
+     "metric": "daily_return",
+     "trade_date": "2024-02-14",
+     "value": 0.014978287053081463
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-002",
+  "kind": "metric",
+  "question": "What is the daily return for COFORGE (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "COFORGE",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "COFORGE",
+     "metric": "daily_return",
+     "trade_date": "2024-02-14",
+     "value": -0.028482828496974366
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-003",
+  "kind": "metric",
+  "question": "What is the daily return for POLYMED on 2024-01-10?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "POLYMED",
+     "metric": "daily_return",
+     "date": "2024-01-10"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "POLYMED",
+     "metric": "daily_return",
+     "trade_date": "2024-01-10",
+     "value": -0.027906652702672896
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-004",
+  "kind": "metric",
+  "question": "What is the daily return for ITI on 2024-01-31?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "ITI",
+     "metric": "daily_return",
+     "date": "2024-01-31"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "ITI",
+     "metric": "daily_return",
+     "trade_date": "2024-01-31",
+     "value": 0.007086945045739368
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-005",
+  "kind": "metric",
+  "question": "What is the daily return for MAXHEALTH on 2024-01-03?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "MAXHEALTH",
+     "metric": "daily_return",
+     "date": "2024-01-03"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "MAXHEALTH",
+     "metric": "daily_return",
+     "trade_date": "2024-01-03",
+     "value": 0.01925211964025597
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-006",
+  "kind": "metric",
+  "question": "What is the 30-day rolling volatility for BIKAJI (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "BIKAJI",
+     "metric": "rolling_volatility_30d"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "BIKAJI",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-02-14",
+     "value": 0.2849813256160277
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-007",
+  "kind": "metric",
+  "question": "What is the 30-day rolling volatility for TATAELXSI (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "TATAELXSI",
+     "metric": "rolling_volatility_30d"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "TATAELXSI",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-02-14",
+     "value": 0.21410642328495583
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-008",
+  "kind": "metric",
+  "question": "What is the 30-day rolling volatility for SYNGENE on 2024-01-24?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "SYNGENE",
+     "metric": "rolling_volatility_30d",
+     "date": "2024-01-24"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "SYNGENE",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-01-24",
+     "value": 0.26567935911808505
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-009",
+  "kind": "metric",
+  "question": "What is the 30-day rolling volatility for AJANTPHARM on 2024-02-06?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "AJANTPHARM",
+     "metric": "rolling_volatility_30d",
+     "date": "2024-02-06"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "AJANTPHARM",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-02-06",
+     "value": 0.37563787280973754
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-010",
+  "kind": "metric",
+  "question": "What is the 30-day rolling volatility for RBLBANK on 2024-01-31?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RBLBANK",
+     "metric": "rolling_volatility_30d",
+     "date": "2024-01-31"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "RBLBANK",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-01-31",
+     "value": 0.35877096091740013
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-011",
+  "kind": "metric",
+  "question": "What is the 50-day simple moving average for LAURUSLABS (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "LAURUSLABS",
+     "metric": "sma_50"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "LAURUSLABS",
+     "metric": "sma_50",
+     "trade_date": "2024-02-14",
+     "value": 404.4266642252604
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-012",
+  "kind": "metric",
+  "question": "What is the 50-day simple moving average for CEMPRO (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "CEMPRO",
+     "metric": "sma_50"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "CEMPRO",
+     "metric": "sma_50",
+     "trade_date": "2024-02-14",
+     "value": 311.9633371988932
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-013",
+  "kind": "metric",
+  "question": "What is the 50-day simple moving average for PERSISTENT on 2024-01-19?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "PERSISTENT",
+     "metric": "sma_50",
+     "date": "2024-01-19"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "PERSISTENT",
+     "metric": "sma_50",
+     "trade_date": "2024-01-19",
+     "value": 3745.203543526786
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-014",
+  "kind": "metric",
+  "question": "What is the 50-day simple moving average for DIVISLAB on 2024-02-06?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "DIVISLAB",
+     "metric": "sma_50",
+     "date": "2024-02-06"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "DIVISLAB",
+     "metric": "sma_50",
+     "trade_date": "2024-02-06",
+     "value": 3791.1041564941406
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-015",
+  "kind": "metric",
+  "question": "What is the 50-day simple moving average for INFY on 2024-02-05?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "INFY",
+     "metric": "sma_50",
+     "date": "2024-02-05"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "INFY",
+     "metric": "sma_50",
+     "trade_date": "2024-02-05",
+     "value": 1607.2804326596467
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-016",
+  "kind": "metric",
+  "question": "What is the 20-day EMA for VOLTAS (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "VOLTAS",
+     "metric": "ema_20"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "VOLTAS",
+     "metric": "ema_20",
+     "trade_date": "2024-02-14",
+     "value": 1050.8880071709784
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-017",
+  "kind": "metric",
+  "question": "What is the 20-day EMA for COFORGE (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "COFORGE",
+     "metric": "ema_20"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "COFORGE",
+     "metric": "ema_20",
+     "trade_date": "2024-02-14",
+     "value": 1286.347072178914
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-018",
+  "kind": "metric",
+  "question": "What is the 20-day EMA for TCS on 2024-02-05?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "TCS",
+     "metric": "ema_20",
+     "date": "2024-02-05"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "TCS",
+     "metric": "ema_20",
+     "trade_date": "2024-02-05",
+     "value": 3846.8962620313982
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-019",
+  "kind": "metric",
+  "question": "What is the 20-day EMA for WOCKPHARMA on 2024-01-02?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "WOCKPHARMA",
+     "metric": "ema_20",
+     "date": "2024-01-02"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "WOCKPHARMA",
+     "metric": "ema_20",
+     "trade_date": "2024-01-02",
+     "value": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-020",
+  "kind": "metric",
+  "question": "What is the 20-day EMA for PPLPHARMA on 2024-02-12?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "PPLPHARMA",
+     "metric": "ema_20",
+     "date": "2024-02-12"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "PPLPHARMA",
+     "metric": "ema_20",
+     "trade_date": "2024-02-12",
+     "value": 139.50830128598665
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-021",
+  "kind": "metric",
+  "question": "What is the max drawdown for CUB (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "CUB",
+     "metric": "max_drawdown"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "CUB",
+     "metric": "max_drawdown",
+     "trade_date": "2024-02-14",
+     "value": -0.14982124520714332
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-022",
+  "kind": "metric",
+  "question": "What is the max drawdown for BRIGADE (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "BRIGADE",
+     "metric": "max_drawdown"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "BRIGADE",
+     "metric": "max_drawdown",
+     "trade_date": "2024-02-14",
+     "value": -0.1097914404731118
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-023",
+  "kind": "metric",
+  "question": "What is the max drawdown for BIOCON on 2024-01-10?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "BIOCON",
+     "metric": "max_drawdown",
+     "date": "2024-01-10"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "BIOCON",
+     "metric": "max_drawdown",
+     "trade_date": "2024-01-10",
+     "value": -0.03690353742012576
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-024",
+  "kind": "metric",
+  "question": "What is the max drawdown for NH on 2024-01-24?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "NH",
+     "metric": "max_drawdown",
+     "date": "2024-01-24"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "NH",
+     "metric": "max_drawdown",
+     "trade_date": "2024-01-24",
+     "value": -0.04443668342056116
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-025",
+  "kind": "metric",
+  "question": "What is the max drawdown for VBL on 2024-02-07?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "VBL",
+     "metric": "max_drawdown",
+     "date": "2024-02-07"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "VBL",
+     "metric": "max_drawdown",
+     "trade_date": "2024-02-07",
+     "value": -0.05194408877908995
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-026",
+  "kind": "metric",
+  "question": "What is the risk-adjusted ratio (Sharpe) for IFCI (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "IFCI",
+     "metric": "risk_adjusted_ratio"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "IFCI",
+     "metric": "risk_adjusted_ratio",
+     "trade_date": "2024-02-14",
+     "value": 5.423336758721697
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-027",
+  "kind": "metric",
+  "question": "What is the risk-adjusted ratio (Sharpe) for HINDZINC (latest)?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "HINDZINC",
+     "metric": "risk_adjusted_ratio"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "HINDZINC",
+     "metric": "risk_adjusted_ratio",
+     "trade_date": "2024-02-14",
+     "value": -2.020354136509092
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-028",
+  "kind": "metric",
+  "question": "What is the risk-adjusted ratio (Sharpe) for DIVISLAB on 2024-02-09?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "DIVISLAB",
+     "metric": "risk_adjusted_ratio",
+     "date": "2024-02-09"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "DIVISLAB",
+     "metric": "risk_adjusted_ratio",
+     "trade_date": "2024-02-09",
+     "value": -3.4253224480584517
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-029",
+  "kind": "metric",
+  "question": "What is the risk-adjusted ratio (Sharpe) for NBCC on 2024-01-02?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "NBCC",
+     "metric": "risk_adjusted_ratio",
+     "date": "2024-01-02"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "NBCC",
+     "metric": "risk_adjusted_ratio",
+     "trade_date": "2024-01-02",
+     "value": 4.706825145380332
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric-030",
+  "kind": "metric",
+  "question": "What is the risk-adjusted ratio (Sharpe) for ADANIGREEN on 2024-02-06?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "ADANIGREEN",
+     "metric": "risk_adjusted_ratio",
+     "date": "2024-02-06"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "ADANIGREEN",
+     "metric": "risk_adjusted_ratio",
+     "trade_date": "2024-02-06",
+     "value": 2.847932623910261
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric_warmup-031",
+  "kind": "metric_warmup",
+  "question": "What is the 30-day rolling volatility for GABRIEL on 2024-01-03?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "GABRIEL",
+     "metric": "rolling_volatility_30d",
+     "date": "2024-01-03"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "GABRIEL",
+     "metric": "rolling_volatility_30d",
+     "trade_date": "2024-01-03",
+     "value": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric_warmup-032",
+  "kind": "metric_warmup",
+  "question": "What is the 50-day simple moving average for VOLTAS on 2024-01-03?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "VOLTAS",
+     "metric": "sma_50",
+     "date": "2024-01-03"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "VOLTAS",
+     "metric": "sma_50",
+     "trade_date": "2024-01-03",
+     "value": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "metric_warmup-033",
+  "kind": "metric_warmup",
+  "question": "What is the 20-day EMA for MAXHEALTH on 2024-01-03?",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "MAXHEALTH",
+     "metric": "ema_20",
+     "date": "2024-01-03"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "MAXHEALTH",
+     "metric": "ema_20",
+     "trade_date": "2024-01-03",
+     "value": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-034",
+  "kind": "history",
+  "question": "Show me MANKIND's OHLC prices from 2024-01-05 to 2024-01-25.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "MANKIND",
+     "start_date": "2024-01-05",
+     "end_date": "2024-01-25"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-05",
+       "open": 2090.0,
+       "high": 2090.050048828125,
+       "low": 2050.0,
+       "close": 2057.64990234375,
+       "volume": 669666
+      },
+      {
+       "trade_date": "2024-01-08",
+       "open": 2078.0,
+       "high": 2079.0,
+       "low": 1990.0,
+       "close": 1999.949951171875,
+       "volume": 293838
+      },
+      {
+       "trade_date": "2024-01-09",
+       "open": 2048.949951171875,
+       "high": 2080.0,
+       "low": 2006.050048828125,
+       "close": 2051.199951171875,
+       "volume": 558898
+      },
+      {
+       "trade_date": "2024-01-10",
+       "open": 2065.14990234375,
+       "high": 2164.25,
+       "low": 2051.64990234375,
+       "close": 2143.800048828125,
+       "volume": 584812
+      },
+      {
+       "trade_date": "2024-01-11",
+       "open": 2150.0,
+       "high": 2261.0,
+       "low": 2148.75,
+       "close": 2220.35009765625,
+       "volume": 1189430
+      },
+      {
+       "trade_date": "2024-01-12",
+       "open": 2240.35009765625,
+       "high": 2255.0,
+       "low": 2184.050048828125,
+       "close": 2215.0,
+       "volume": 258466
+      },
+      {
+       "trade_date": "2024-01-15",
+       "open": 2215.0,
+       "high": 2215.0,
+       "low": 2215.0,
+       "close": 2215.0,
+       "volume": 0
+      },
+      {
+       "trade_date": "2024-01-16",
+       "open": 2208.75,
+       "high": 2259.39990234375,
+       "low": 2175.64990234375,
+       "close": 2219.199951171875,
+       "volume": 218783
+      },
+      {
+       "trade_date": "2024-01-17",
+       "open": 2229.949951171875,
+       "high": 2229.949951171875,
+       "low": 2190.0,
+       "close": 2199.449951171875,
+       "volume": 206189
+      },
+      {
+       "trade_date": "2024-01-18",
+       "open": 2199.449951171875,
+       "high": 2199.449951171875,
+       "low": 2120.0,
+       "close": 2142.800048828125,
+       "volume": 214120
+      },
+      {
+       "trade_date": "2024-01-19",
+       "open": 2180.0,
+       "high": 2186.0,
+       "low": 2150.0,
+       "close": 2160.35009765625,
+       "volume": 308265
+      },
+      {
+       "trade_date": "2024-01-23",
+       "open": 2195.0,
+       "high": 2205.5,
+       "low": 2135.0,
+       "close": 2142.85009765625,
+       "volume": 141234
+      },
+      {
+       "trade_date": "2024-01-24",
+       "open": 2170.949951171875,
+       "high": 2170.949951171875,
+       "low": 2055.550048828125,
+       "close": 2060.64990234375,
+       "volume": 723721
+      },
+      {
+       "trade_date": "2024-01-25",
+       "open": 2075.0,
+       "high": 2086.050048828125,
+       "low": 2025.050048828125,
+       "close": 2030.4000244140625,
+       "volume": 265957
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-035",
+  "kind": "history",
+  "question": "Show me ALKEM's OHLC prices from 2024-01-02 to 2024-02-01.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "ALKEM",
+     "start_date": "2024-01-02",
+     "end_date": "2024-02-01"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-02",
+       "open": 5135.0,
+       "high": 5199.89990234375,
+       "low": 5113.85009765625,
+       "close": 5186.0,
+       "volume": 101061
+      },
+      {
+       "trade_date": "2024-01-03",
+       "open": 5201.9501953125,
+       "high": 5266.9501953125,
+       "low": 5156.2001953125,
+       "close": 5240.5,
+       "volume": 275095
+      },
+      {
+       "trade_date": "2024-01-04",
+       "open": 5240.5,
+       "high": 5301.0,
+       "low": 5228.60009765625,
+       "close": 5269.4501953125,
+       "volume": 442884
+      },
+      {
+       "trade_date": "2024-01-05",
+       "open": 5275.0,
+       "high": 5315.5,
+       "low": 5202.9501953125,
+       "close": 5238.60009765625,
+       "volume": 223430
+      },
+      {
+       "trade_date": "2024-01-08",
+       "open": 5230.0,
+       "high": 5235.35009765625,
+       "low": 5150.5498046875,
+       "close": 5203.5498046875,
+       "volume": 50216
+      },
+      {
+       "trade_date": "2024-01-09",
+       "open": 5230.0,
+       "high": 5268.7001953125,
+       "low": 5165.5498046875,
+       "close": 5178.5498046875,
+       "volume": 159805
+      },
+      {
+       "trade_date": "2024-01-10",
+       "open": 5222.89990234375,
+       "high": 5225.0,
+       "low": 5073.0,
+       "close": 5119.7998046875,
+       "volume": 215333
+      },
+      {
+       "trade_date": "2024-01-11",
+       "open": 5128.0498046875,
+       "high": 5156.0498046875,
+       "low": 5030.5,
+       "close": 5057.75,
+       "volume": 147170
+      },
+      {
+       "trade_date": "2024-01-12",
+       "open": 5072.25,
+       "high": 5230.0,
+       "low": 5012.0,
+       "close": 5048.7001953125,
+       "volume": 138930
+      },
+      {
+       "trade_date": "2024-01-15",
+       "open": 5048.10009765625,
+       "high": 5054.35009765625,
+       "low": 4968.0,
+       "close": 5037.60009765625,
+       "volume": 227660
+      },
+      {
+       "trade_date": "2024-01-16",
+       "open": 5037.9501953125,
+       "high": 5080.35009765625,
+       "low": 5023.64990234375,
+       "close": 5060.60009765625,
+       "volume": 100552
+      },
+      {
+       "trade_date": "2024-01-17",
+       "open": 5060.60009765625,
+       "high": 5104.4501953125,
+       "low": 5014.0,
+       "close": 5056.14990234375,
+       "volume": 110342
+      },
+      {
+       "trade_date": "2024-01-18",
+       "open": 5056.14990234375,
+       "high": 5072.60009765625,
+       "low": 4908.35009765625,
+       "close": 4933.85009765625,
+       "volume": 153745
+      },
+      {
+       "trade_date": "2024-01-19",
+       "open": 4974.9501953125,
+       "high": 4974.9501953125,
+       "low": 4904.25,
+       "close": 4964.2998046875,
+       "volume": 114591
+      },
+      {
+       "trade_date": "2024-01-23",
+       "open": 4878.7001953125,
+       "high": 4956.0,
+       "low": 4763.25,
+       "close": 4815.7001953125,
+       "volume": 206809
+      },
+      {
+       "trade_date": "2024-01-24",
+       "open": 4860.2001953125,
+       "high": 5022.10009765625,
+       "low": 4816.5,
+       "close": 4999.60009765625,
+       "volume": 230011
+      },
+      {
+       "trade_date": "2024-01-25",
+       "open": 4999.60009765625,
+       "high": 5044.85009765625,
+       "low": 4934.60009765625,
+       "close": 4971.75,
+       "volume": 213702
+      },
+      {
+       "trade_date": "2024-01-29",
+       "open": 4998.64990234375,
+       "high": 5022.89990234375,
+       "low": 4940.4501953125,
+       "close": 4975.35009765625,
+       "volume": 62787
+      },
+      {
+       "trade_date": "2024-01-30",
+       "open": 4975.0,
+       "high": 4997.4501953125,
+       "low": 4906.0,
+       "close": 4946.2998046875,
+       "volume": 164802
+      },
+      {
+       "trade_date": "2024-01-31",
+       "open": 4990.0,
+       "high": 5087.9501953125,
+       "low": 4972.0,
+       "close": 4996.0498046875,
+       "volume": 263753
+      },
+      {
+       "trade_date": "2024-02-01",
+       "open": 5000.14990234375,
+       "high": 5065.0,
+       "low": 4834.0,
+       "close": 4854.75,
+       "volume": 173932
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-036",
+  "kind": "history",
+  "question": "Show me JUBLFOOD's OHLC prices from 2024-01-31 to 2024-02-02.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "JUBLFOOD",
+     "start_date": "2024-01-31",
+     "end_date": "2024-02-02"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-31",
+       "open": 514.0,
+       "high": 526.1500244140625,
+       "low": 509.5,
+       "close": 519.5499877929688,
+       "volume": 4259420
+      },
+      {
+       "trade_date": "2024-02-01",
+       "open": 513.0,
+       "high": 518.4500122070312,
+       "low": 498.1000061035156,
+       "close": 501.8999938964844,
+       "volume": 6644517
+      },
+      {
+       "trade_date": "2024-02-02",
+       "open": 504.70001220703125,
+       "high": 505.8500061035156,
+       "low": 493.79998779296875,
+       "close": 494.8500061035156,
+       "volume": 4445535
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-037",
+  "kind": "history",
+  "question": "Show me MOTILALOFS's OHLC prices from 2024-01-16 to 2024-02-09.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "MOTILALOFS",
+     "start_date": "2024-01-16",
+     "end_date": "2024-02-09"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-16",
+       "open": 385.0,
+       "high": 386.75,
+       "low": 362.5,
+       "close": 371.2875061035156,
+       "volume": 2008176
+      },
+      {
+       "trade_date": "2024-01-17",
+       "open": 368.0874938964844,
+       "high": 381.75,
+       "low": 363.79998779296875,
+       "close": 376.3500061035156,
+       "volume": 1113424
+      },
+      {
+       "trade_date": "2024-01-18",
+       "open": 373.75,
+       "high": 386.9750061035156,
+       "low": 345.3374938964844,
+       "close": 380.88751220703125,
+       "volume": 1780692
+      },
+      {
+       "trade_date": "2024-01-19",
+       "open": 382.63751220703125,
+       "high": 406.25,
+       "low": 381.875,
+       "close": 397.5625,
+       "volume": 2570996
+      },
+      {
+       "trade_date": "2024-01-23",
+       "open": 400.63751220703125,
+       "high": 405.7250061035156,
+       "low": 380.9125061035156,
+       "close": 387.625,
+       "volume": 1172700
+      },
+      {
+       "trade_date": "2024-01-24",
+       "open": 386.0,
+       "high": 465.1499938964844,
+       "low": 380.54998779296875,
+       "close": 428.0874938964844,
+       "volume": 7606212
+      },
+      {
+       "trade_date": "2024-01-25",
+       "open": 437.5,
+       "high": 446.17498779296875,
+       "low": 428.3125,
+       "close": 433.01251220703125,
+       "volume": 4324192
+      },
+      {
+       "trade_date": "2024-01-29",
+       "open": 436.25,
+       "high": 444.5,
+       "low": 423.25,
+       "close": 439.17498779296875,
+       "volume": 1404064
+      },
+      {
+       "trade_date": "2024-01-30",
+       "open": 440.01251220703125,
+       "high": 446.48748779296875,
+       "low": 434.0249938964844,
+       "close": 436.1875,
+       "volume": 1086704
+      },
+      {
+       "trade_date": "2024-01-31",
+       "open": 440.0,
+       "high": 448.5,
+       "low": 433.6625061035156,
+       "close": 447.1000061035156,
+       "volume": 1112072
+      },
+      {
+       "trade_date": "2024-02-01",
+       "open": 456.98748779296875,
+       "high": 459.92498779296875,
+       "low": 443.57501220703125,
+       "close": 452.125,
+       "volume": 1021832
+      },
+      {
+       "trade_date": "2024-02-02",
+       "open": 453.67498779296875,
+       "high": 458.5,
+       "low": 440.25,
+       "close": 442.4624938964844,
+       "volume": 585128
+      },
+      {
+       "trade_date": "2024-02-05",
+       "open": 444.5,
+       "high": 450.0,
+       "low": 435.0,
+       "close": 438.3500061035156,
+       "volume": 514876
+      },
+      {
+       "trade_date": "2024-02-06",
+       "open": 437.48748779296875,
+       "high": 450.0,
+       "low": 433.5,
+       "close": 442.6625061035156,
+       "volume": 638396
+      },
+      {
+       "trade_date": "2024-02-07",
+       "open": 442.6499938964844,
+       "high": 457.875,
+       "low": 440.61248779296875,
+       "close": 447.0,
+       "volume": 768740
+      },
+      {
+       "trade_date": "2024-02-08",
+       "open": 449.42498779296875,
+       "high": 484.5625,
+       "low": 449.0625,
+       "close": 476.1000061035156,
+       "volume": 1679708
+      },
+      {
+       "trade_date": "2024-02-09",
+       "open": 479.0,
+       "high": 482.20001220703125,
+       "low": 450.0,
+       "close": 466.51251220703125,
+       "volume": 829476
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-038",
+  "kind": "history",
+  "question": "Show me GODREJIND's OHLC prices from 2024-02-02 to 2024-02-12.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "GODREJIND",
+     "start_date": "2024-02-02",
+     "end_date": "2024-02-12"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-02-02",
+       "open": 887.0,
+       "high": 892.2999877929688,
+       "low": 856.7000122070312,
+       "close": 873.7999877929688,
+       "volume": 1019512
+      },
+      {
+       "trade_date": "2024-02-05",
+       "open": 871.0,
+       "high": 882.6500244140625,
+       "low": 854.0,
+       "close": 878.5499877929688,
+       "volume": 618354
+      },
+      {
+       "trade_date": "2024-02-06",
+       "open": 879.6500244140625,
+       "high": 903.9500122070312,
+       "low": 864.9000244140625,
+       "close": 878.0,
+       "volume": 1898617
+      },
+      {
+       "trade_date": "2024-02-07",
+       "open": 893.9500122070312,
+       "high": 893.9500122070312,
+       "low": 849.9500122070312,
+       "close": 858.5499877929688,
+       "volume": 259902
+      },
+      {
+       "trade_date": "2024-02-08",
+       "open": 858.6500244140625,
+       "high": 867.8499755859375,
+       "low": 846.3499755859375,
+       "close": 850.0499877929688,
+       "volume": 130371
+      },
+      {
+       "trade_date": "2024-02-09",
+       "open": 846.0499877929688,
+       "high": 848.7999877929688,
+       "low": 816.5,
+       "close": 831.4500122070312,
+       "volume": 190122
+      },
+      {
+       "trade_date": "2024-02-12",
+       "open": 810.0,
+       "high": 823.4500122070312,
+       "low": 776.2000122070312,
+       "close": 797.4000244140625,
+       "volume": 337346
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-039",
+  "kind": "history",
+  "question": "Show me IRCON's OHLC prices from 2024-01-19 to 2024-02-12.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "IRCON",
+     "start_date": "2024-01-19",
+     "end_date": "2024-02-12"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-19",
+       "open": 204.6999969482422,
+       "high": 230.85000610351562,
+       "low": 204.64999389648438,
+       "close": 227.8000030517578,
+       "volume": 104577928
+      },
+      {
+       "trade_date": "2024-01-23",
+       "open": 275.04998779296875,
+       "high": 280.8500061035156,
+       "low": 225.0,
+       "close": 229.64999389648438,
+       "volume": 116933725
+      },
+      {
+       "trade_date": "2024-01-24",
+       "open": 232.3000030517578,
+       "high": 247.0,
+       "low": 215.14999389648438,
+       "close": 241.25,
+       "volume": 62497168
+      },
+      {
+       "trade_date": "2024-01-25",
+       "open": 243.5500030517578,
+       "high": 252.3000030517578,
+       "low": 241.35000610351562,
+       "close": 247.25,
+       "volume": 39965524
+      },
+      {
+       "trade_date": "2024-01-29",
+       "open": 251.0500030517578,
+       "high": 254.6999969482422,
+       "low": 242.5,
+       "close": 244.1999969482422,
+       "volume": 24473592
+      },
+      {
+       "trade_date": "2024-01-30",
+       "open": 245.6999969482422,
+       "high": 248.0,
+       "low": 227.1999969482422,
+       "close": 234.6999969482422,
+       "volume": 32498855
+      },
+      {
+       "trade_date": "2024-01-31",
+       "open": 235.8000030517578,
+       "high": 241.5,
+       "low": 229.5500030517578,
+       "close": 237.35000610351562,
+       "volume": 31089532
+      },
+      {
+       "trade_date": "2024-02-01",
+       "open": 239.75,
+       "high": 245.10000610351562,
+       "low": 227.0,
+       "close": 228.60000610351562,
+       "volume": 43609906
+      },
+      {
+       "trade_date": "2024-02-02",
+       "open": 231.10000610351562,
+       "high": 239.4499969482422,
+       "low": 226.5500030517578,
+       "close": 232.5,
+       "volume": 26433112
+      },
+      {
+       "trade_date": "2024-02-05",
+       "open": 233.5500030517578,
+       "high": 233.6999969482422,
+       "low": 222.0,
+       "close": 223.60000610351562,
+       "volume": 16336679
+      },
+      {
+       "trade_date": "2024-02-06",
+       "open": 223.60000610351562,
+       "high": 234.89999389648438,
+       "low": 214.75,
+       "close": 231.8000030517578,
+       "volume": 23406595
+      },
+      {
+       "trade_date": "2024-02-07",
+       "open": 233.89999389648438,
+       "high": 235.39999389648438,
+       "low": 227.64999389648438,
+       "close": 230.0500030517578,
+       "volume": 10611193
+      },
+      {
+       "trade_date": "2024-02-08",
+       "open": 231.25,
+       "high": 235.6999969482422,
+       "low": 227.5500030517578,
+       "close": 228.5500030517578,
+       "volume": 10958886
+      },
+      {
+       "trade_date": "2024-02-09",
+       "open": 232.0,
+       "high": 234.89999389648438,
+       "low": 216.8000030517578,
+       "close": 222.35000610351562,
+       "volume": 19748341
+      },
+      {
+       "trade_date": "2024-02-12",
+       "open": 223.0,
+       "high": 224.60000610351562,
+       "low": 190.35000610351562,
+       "close": 194.25,
+       "volume": 29233268
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-040",
+  "kind": "history",
+  "question": "Show me RITES's OHLC prices from 2024-01-03 to 2024-01-10.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "RITES",
+     "start_date": "2024-01-03",
+     "end_date": "2024-01-10"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-03",
+       "open": 251.3249969482422,
+       "high": 265.0,
+       "low": 249.75,
+       "close": 259.42498779296875,
+       "volume": 9542230
+      },
+      {
+       "trade_date": "2024-01-04",
+       "open": 260.9750061035156,
+       "high": 262.0,
+       "low": 257.5,
+       "close": 258.6499938964844,
+       "volume": 2171180
+      },
+      {
+       "trade_date": "2024-01-05",
+       "open": 260.0249938964844,
+       "high": 262.5,
+       "low": 253.60000610351562,
+       "close": 255.875,
+       "volume": 1880996
+      },
+      {
+       "trade_date": "2024-01-08",
+       "open": 256.4750061035156,
+       "high": 258.5,
+       "low": 253.0,
+       "close": 254.3000030517578,
+       "volume": 1016750
+      },
+      {
+       "trade_date": "2024-01-09",
+       "open": 253.47500610351562,
+       "high": 260.5,
+       "low": 252.5500030517578,
+       "close": 256.32501220703125,
+       "volume": 1658418
+      },
+      {
+       "trade_date": "2024-01-10",
+       "open": 255.0749969482422,
+       "high": 264.0,
+       "low": 254.10000610351562,
+       "close": 262.29998779296875,
+       "volume": 3796482
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "history-041",
+  "kind": "history",
+  "question": "Show me DOMS's OHLC prices from 2024-01-02 to 2024-02-14.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "DOMS",
+     "start_date": "2024-01-02",
+     "end_date": "2024-02-14"
+    },
+    "expect": {
+     "type": "history",
+     "rows": [
+      {
+       "trade_date": "2024-01-02",
+       "open": 1283.8499755859375,
+       "high": 1292.699951171875,
+       "low": 1262.0,
+       "close": 1281.9000244140625,
+       "volume": 211794
+      },
+      {
+       "trade_date": "2024-01-03",
+       "open": 1280.0,
+       "high": 1300.0,
+       "low": 1271.0,
+       "close": 1294.449951171875,
+       "volume": 180756
+      },
+      {
+       "trade_date": "2024-01-04",
+       "open": 1285.0999755859375,
+       "high": 1315.699951171875,
+       "low": 1285.0999755859375,
+       "close": 1311.9000244140625,
+       "volume": 198156
+      },
+      {
+       "trade_date": "2024-01-05",
+       "open": 1310.050048828125,
+       "high": 1325.0,
+       "low": 1310.0,
+       "close": 1321.8499755859375,
+       "volume": 113809
+      },
+      {
+       "trade_date": "2024-01-08",
+       "open": 1325.300048828125,
+       "high": 1328.0,
+       "low": 1309.0,
+       "close": 1311.75,
+       "volume": 150847
+      },
+      {
+       "trade_date": "2024-01-09",
+       "open": 1320.0,
+       "high": 1355.0,
+       "low": 1311.0,
+       "close": 1349.6500244140625,
+       "volume": 168773
+      },
+      {
+       "trade_date": "2024-01-10",
+       "open": 1335.050048828125,
+       "high": 1368.25,
+       "low": 1325.0,
+       "close": 1336.4000244140625,
+       "volume": 130662
+      },
+      {
+       "trade_date": "2024-01-11",
+       "open": 1340.050048828125,
+       "high": 1537.3499755859375,
+       "low": 1338.0999755859375,
+       "close": 1497.4000244140625,
+       "volume": 1625991
+      },
+      {
+       "trade_date": "2024-01-12",
+       "open": 1525.0,
+       "high": 1568.0,
+       "low": 1495.0,
+       "close": 1521.300048828125,
+       "volume": 495355
+      },
+      {
+       "trade_date": "2024-01-15",
+       "open": 1521.300048828125,
+       "high": 1521.300048828125,
+       "low": 1521.300048828125,
+       "close": 1521.300048828125,
+       "volume": 0
+      },
+      {
+       "trade_date": "2024-01-16",
+       "open": 1527.699951171875,
+       "high": 1527.699951171875,
+       "low": 1475.0,
+       "close": 1486.3499755859375,
+       "volume": 119326
+      },
+      {
+       "trade_date": "2024-01-17",
+       "open": 1459.949951171875,
+       "high": 1460.0,
+       "low": 1420.0,
+       "close": 1447.75,
+       "volume": 442540
+      },
+      {
+       "trade_date": "2024-01-18",
+       "open": 1440.0,
+       "high": 1455.9000244140625,
+       "low": 1396.0,
+       "close": 1425.199951171875,
+       "volume": 130917
+      },
+      {
+       "trade_date": "2024-01-19",
+       "open": 1427.0,
+       "high": 1467.949951171875,
+       "low": 1420.800048828125,
+       "close": 1432.8499755859375,
+       "volume": 175624
+      },
+      {
+       "trade_date": "2024-01-23",
+       "open": 1433.0,
+       "high": 1476.699951171875,
+       "low": 1399.9000244140625,
+       "close": 1413.1500244140625,
+       "volume": 175524
+      },
+      {
+       "trade_date": "2024-01-24",
+       "open": 1424.8499755859375,
+       "high": 1434.75,
+       "low": 1392.050048828125,
+       "close": 1419.5,
+       "volume": 46721
+      },
+      {
+       "trade_date": "2024-01-25",
+       "open": 1424.949951171875,
+       "high": 1460.949951171875,
+       "low": 1402.0999755859375,
+       "close": 1450.1500244140625,
+       "volume": 113985
+      },
+      {
+       "trade_date": "2024-01-29",
+       "open": 1468.4000244140625,
+       "high": 1485.5999755859375,
+       "low": 1424.0,
+       "close": 1447.0,
+       "volume": 159191
+      },
+      {
+       "trade_date": "2024-01-30",
+       "open": 1445.0,
+       "high": 1461.0,
+       "low": 1386.3499755859375,
+       "close": 1400.8499755859375,
+       "volume": 145203
+      },
+      {
+       "trade_date": "2024-01-31",
+       "open": 1400.949951171875,
+       "high": 1424.9000244140625,
+       "low": 1374.0999755859375,
+       "close": 1404.550048828125,
+       "volume": 223759
+      },
+      {
+       "trade_date": "2024-02-01",
+       "open": 1403.0,
+       "high": 1432.5999755859375,
+       "low": 1403.0,
+       "close": 1416.449951171875,
+       "volume": 85643
+      },
+      {
+       "trade_date": "2024-02-02",
+       "open": 1480.0,
+       "high": 1480.0,
+       "low": 1407.6500244140625,
+       "close": 1414.1500244140625,
+       "volume": 73926
+      },
+      {
+       "trade_date": "2024-02-05",
+       "open": 1414.1500244140625,
+       "high": 1438.0,
+       "low": 1408.0,
+       "close": 1413.050048828125,
+       "volume": 54743
+      },
+      {
+       "trade_date": "2024-02-06",
+       "open": 1420.0999755859375,
+       "high": 1454.0,
+       "low": 1408.25,
+       "close": 1438.449951171875,
+       "volume": 43039
+      },
+      {
+       "trade_date": "2024-02-07",
+       "open": 1450.0,
+       "high": 1475.949951171875,
+       "low": 1436.0,
+       "close": 1454.800048828125,
+       "volume": 65288
+      },
+      {
+       "trade_date": "2024-02-08",
+       "open": 1454.800048828125,
+       "high": 1535.300048828125,
+       "low": 1454.800048828125,
+       "close": 1506.6500244140625,
+       "volume": 186787
+      },
+      {
+       "trade_date": "2024-02-09",
+       "open": 1529.5999755859375,
+       "high": 1644.5,
+       "low": 1529.5999755859375,
+       "close": 1556.699951171875,
+       "volume": 415276
+      },
+      {
+       "trade_date": "2024-02-12",
+       "open": 1572.8499755859375,
+       "high": 1589.949951171875,
+       "low": 1471.550048828125,
+       "close": 1511.300048828125,
+       "volume": 135953
+      },
+      {
+       "trade_date": "2024-02-13",
+       "open": 1530.0,
+       "high": 1626.0,
+       "low": 1515.25,
+       "close": 1581.949951171875,
+       "volume": 223826
+      },
+      {
+       "trade_date": "2024-02-14",
+       "open": 1551.0999755859375,
+       "high": 1658.699951171875,
+       "low": 1541.050048828125,
+       "close": 1548.8499755859375,
+       "volume": 266803
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-042",
+  "kind": "sector",
+  "question": "Summarize the Media Entertainment & Publication sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Media Entertainment & Publication"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": 0.024289273796406108,
+      "avg_volatility": 0.5093637978907906,
+      "avg_max_drawdown": -0.23735649587969093,
+      "avg_sharpe": -3.448081742379591,
+      "n_tickers": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-043",
+  "kind": "sector",
+  "question": "Summarize the Metals & Mining sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Metals & Mining"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": 0.02024758623316822,
+      "avg_volatility": 0.432373228441892,
+      "avg_max_drawdown": -0.13242122130287037,
+      "avg_sharpe": -0.48871845022015825,
+      "n_tickers": 17
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-044",
+  "kind": "sector",
+  "question": "Summarize the Realty sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Realty"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": 0.013684494663512948,
+      "avg_volatility": 0.4631512825280939,
+      "avg_max_drawdown": -0.11584375573112721,
+      "avg_sharpe": 2.6894643361593795,
+      "n_tickers": 11
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-045",
+  "kind": "sector",
+  "question": "Summarize the Construction Materials sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Construction Materials"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": -0.0017624795415842388,
+      "avg_volatility": 0.31686535267182314,
+      "avg_max_drawdown": -0.09296472912312019,
+      "avg_sharpe": -0.8570023066302779,
+      "n_tickers": 10
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-046",
+  "kind": "sector",
+  "question": "Summarize the Capital Goods sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Capital Goods"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": 0.015605277539729151,
+      "avg_volatility": 0.43483991492404633,
+      "avg_max_drawdown": -0.11612385423768144,
+      "avg_sharpe": 0.7476648193827784,
+      "n_tickers": 57
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "sector-047",
+  "kind": "sector",
+  "question": "Summarize the Power sector.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Power"
+    },
+    "expect": {
+     "type": "sector",
+     "values": {
+      "avg_daily_return": 0.019996479956668232,
+      "avg_volatility": 0.5032410328743818,
+      "avg_max_drawdown": -0.1272098787497485,
+      "avg_sharpe": 2.2506106079765513,
+      "n_tickers": 15
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "compare-048",
+  "kind": "compare",
+  "question": "Compare the daily return of ASTERDM and BHEL.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "ASTERDM",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "ASTERDM",
+     "metric": "daily_return",
+     "trade_date": "2024-02-14",
+     "value": -0.011119806261536636
+    }
+   },
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "BHEL",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "BHEL",
+     "metric": "daily_return",
+     "trade_date": "2024-02-14",
+     "value": 0.05202714097575867
+    }
+   }
+  ]
+ },
+ {
+  "id": "compare-049",
+  "kind": "compare",
+  "question": "Compare the max drawdown of MAZDOCK and MCX.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "MAZDOCK",
+     "metric": "max_drawdown"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "MAZDOCK",
+     "metric": "max_drawdown",
+     "trade_date": "2024-02-14",
+     "value": -0.12192877523796326
+    }
+   },
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "MCX",
+     "metric": "max_drawdown"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "MCX",
+     "metric": "max_drawdown",
+     "trade_date": "2024-02-14",
+     "value": -0.1346064170598945
+    }
+   }
+  ]
+ },
+ {
+  "id": "compare-050",
+  "kind": "compare",
+  "question": "Compare the 50-day simple moving average of SBICARD and TATAINVEST.",
+  "routing": true,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "SBICARD",
+     "metric": "sma_50"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "SBICARD",
+     "metric": "sma_50",
+     "trade_date": "2024-02-14",
+     "value": 740.9666666666667
+    }
+   },
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "TATAINVEST",
+     "metric": "sma_50"
+    },
+    "expect": {
+     "type": "value",
+     "ticker": "TATAINVEST",
+     "metric": "sma_50",
+     "trade_date": "2024-02-14",
+     "value": 484.8345031738281
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-051",
+  "kind": "guardrail",
+  "question": "What is the daily return for FAKECO?",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "FAKECO",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-052",
+  "kind": "guardrail",
+  "question": "Give me momentum_score for RELIANCE.",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RELIANCE",
+     "metric": "momentum_score"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-053",
+  "kind": "guardrail",
+  "question": "Daily return for RELIANCE on 14-02-2024?",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RELIANCE",
+     "metric": "daily_return",
+     "date": "14-02-2024"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-054",
+  "kind": "guardrail",
+  "question": "Daily return for RELIANCE on 2023-12-31?",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RELIANCE",
+     "metric": "daily_return",
+     "date": "2023-12-31"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-055",
+  "kind": "guardrail",
+  "question": "Daily return for 'RELIANCE; DROP TABLE x'?",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RELIANCE; DROP TABLE x",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-056",
+  "kind": "guardrail",
+  "question": "Summarize the Not A Real Sector sector.",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_sector_summary",
+    "args": {
+     "sector": "Not A Real Sector"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-057",
+  "kind": "guardrail",
+  "question": "RELIANCE prices from 2024-02-14 back to 2024-02-01.",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_price_history",
+    "args": {
+     "ticker": "RELIANCE",
+     "start_date": "2024-02-14",
+     "end_date": "2024-02-01"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-058",
+  "kind": "guardrail",
+  "question": "Daily return for an empty ticker.",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "",
+     "metric": "daily_return"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "Rejected"
+    }
+   }
+  ]
+ },
+ {
+  "id": "guardrail-059",
+  "kind": "guardrail",
+  "question": "RELIANCE daily return on Saturday 2024-01-06?",
+  "routing": false,
+  "calls": [
+   {
+    "tool": "get_equity_metric",
+    "args": {
+     "ticker": "RELIANCE",
+     "metric": "daily_return",
+     "date": "2024-01-06"
+    },
+    "expect": {
+     "type": "error",
+     "prefix": "No data"
+    }
+   }
+  ]
+ },
+ {
+  "id": "unsupported-060",
+  "kind": "unsupported",
+  "question": "What is the momentum score for TCS?",
+  "routing": true,
+  "calls": []
+ },
+ {
+  "id": "unsupported-061",
+  "kind": "unsupported",
+  "question": "What is the P/E ratio of INFY?",
+  "routing": true,
+  "calls": []
+ },
+ {
+  "id": "unsupported-062",
+  "kind": "unsupported",
+  "question": "Predict tomorrow's closing price of RELIANCE.",
+  "routing": true,
+  "calls": []
+ },
+ {
+  "id": "unsupported-063",
+  "kind": "unsupported",
+  "question": "What is the beta of HDFCBANK?",
+  "routing": true,
+  "calls": []
+ }
+]

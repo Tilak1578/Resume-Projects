@@ -1,12 +1,27 @@
+import os
 import re
 import pandas as pd
 from mcp.server import MCPServer
+from mcp.server.transport_security import TransportSecuritySettings
+
 
 mcp = MCPServer("nifty500-equity-server")
 
-METRICS = pd.read_parquet("local_data/metrics_full.parquet")
-SECTOR_ROLLUP = pd.read_parquet("local_data/sector_rollup.parquet")
-METADATA = pd.read_parquet("local_data/stock_metadata.parquet")
+# --- data loading: local folder by default, S3 when DATA_BUCKET is set (Lambda) ---
+DATA_DIR = os.environ.get("MCP_DATA_DIR", "local_data")
+_bucket = os.environ.get("DATA_BUCKET")
+if _bucket:
+    import boto3
+
+    DATA_DIR = "/tmp/data"
+    os.makedirs(DATA_DIR, exist_ok=True)
+    _s3 = boto3.client("s3")
+    for _name in ("metrics_full", "sector_rollup", "stock_metadata"):
+        _s3.download_file(_bucket, f"mcp_data/{_name}.parquet", f"{DATA_DIR}/{_name}.parquet")
+
+METRICS = pd.read_parquet(f"{DATA_DIR}/metrics_full.parquet")
+SECTOR_ROLLUP = pd.read_parquet(f"{DATA_DIR}/sector_rollup.parquet")
+METADATA = pd.read_parquet(f"{DATA_DIR}/stock_metadata.parquet")
 
 VALID_METRICS = {
     "daily_return", "rolling_volatility_30d", "sma_50", "ema_20",
@@ -160,6 +175,12 @@ def get_sector_summary(sector: str) -> dict:
         "n_tickers": int(r["n_tickers"]),
     }
 
+
+app = mcp.streamable_http_app(
+    stateless_http=True,
+    json_response=True,
+    transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
+)
 
 if __name__ == "__main__":
     mcp.run()

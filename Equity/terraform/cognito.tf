@@ -13,4 +13,9 @@ resource "aws_cognito_user_pool" "equity_users" {
 resource "aws_cognito_user_pool_client" "equity_client" {
   name         = "${local.project}-client"
   user_pool_id = aws_cognito_user_pool.equity_users.id
+
+  explicit_auth_flows = [
+    "ALLOW_USER_PASSWORD_AUTH",
+    "ALLOW_REFRESH_TOKEN_AUTH",
+  ]
 }
