@@ -36,6 +36,21 @@ jobs:
       - name: Data-quality tests
         run: pytest tests/test_validate.py -q
 
+  eval:
+    runs-on: ubuntu-latest
+    env:
+      MCP_DATA_DIR: tests/fixtures/mcp_data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-mcp.txt pytest
+      - name: Golden-set evaluation (tool layer)
+        run: python -m pytest tests/test_golden_tools.py -v
+      - name: Scorecard in the run summary
+        run: python -m src.evaluation.scoring | tee -a "$GITHUB_STEP_SUMMARY"
+
   terraform:
     runs-on: ubuntu-latest
     defaults:
@@ -56,9 +71,12 @@ jobs:
       - run: docker build -f docker/consumer.Dockerfile -t nifty500-consumer .
 
   report:
-    needs: [lint, tests, terraform, docker]
+    needs: [lint, tests, eval, terraform, docker]
     if: always()
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
     steps:
       - name: Write summary
         run: |
@@ -68,6 +86,7 @@ jobs:
             echo "|---|---|"
             echo "| lint | ${{ needs.lint.result }} |"
             echo "| tests | ${{ needs.tests.result }} |"
+            echo "| eval | ${{ needs.eval.result }} |"
             echo "| terraform | ${{ needs.terraform.result }} |"
             echo "| docker | ${{ needs.docker.result }} |"
           } >> "$GITHUB_STEP_SUMMARY"
