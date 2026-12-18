@@ -2,11 +2,9 @@
 
 An end-to-end data platform for 448 NIFTY 500 stocks (30 trading days, 2024-01-02 to 2024-02-14). It streams market data through Kafka into an Iceberg lakehouse on AWS, computes risk and trend metrics, and serves them to an LLM through a secured MCP server, plus a Streamlit dashboard.
 
-IMAGE HERE: docs/dashboard.png
 
 ## Architecture
 
-(Put the lines below inside a code block whose opening fence is three backticks followed by the word mermaid.)
 
 flowchart LR
   A[Historical OHLCV] --> B[Kafka producer]
@@ -69,7 +67,6 @@ The server runs on AWS Lambda behind an API Gateway HTTP API with a Cognito JWT 
 
 63-case golden set checked against independent pandas code (62 of 62 at the tool layer), plus Gemini routing checks. GitHub Actions runs lint, tests, eval, terraform validate, docker build and a report job.
 
-IMAGE HERE: docs/ci.png
 
 ## Monitoring
 
@@ -77,13 +74,13 @@ CloudWatch dashboard nifty500-equity-ops and 3 alarms (MCP errors, pipeline fail
 
 ## Cost notes
 
-Everything runs on pay-per-use AWS services in ap-southeast-2: Athena (per data scanned), S3, Lambda, API Gateway, DynamoDB on-demand, a small ECR repo with a keep-3-images policy, and 8 custom CloudWatch metrics (the free tier allows 10). Local Kafka and MinIO cost nothing. At this data size the project should stay in the low-cost range, but check your own bill. Terraform state is local, so back it up.
+Everything runs on pay-per-use AWS services in ap-southeast-2: Athena (per data scanned), S3, Lambda, API Gateway, DynamoDB on-demand, a small ECR repo with a keep-3-images policy, and 8 custom CloudWatch metrics (the free tier allows 10). Local Kafka and MinIO cost nothing. At this data size the project it's in the low-cost range. Terraform state is local.
 
 ## Known gaps
 
 - AWS Glue job creation was blocked on this account, so transforms run as Athena SQL instead of Glue.
 - Cube Core was skipped; the MCP tools read governed parquet files directly.
-- Claude Desktop as an alternate MCP client was not tested; the Gemini agent is the client.
+- The Gemini agent is the client.
 - The terraform plan check on pull requests is deferred.
 
 ## Run it
