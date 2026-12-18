@@ -4,6 +4,7 @@ from google import genai
 from google.genai import types
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
+from src.monitoring.metrics import emit
 
 MODEL_NAME = "models/gemini-3.5-flash-lite"
 
@@ -83,11 +84,17 @@ async def ask(session: ClientSession, question: str) -> str:
     )
 
     for turn in range(MAX_TURNS):
-        response = client.models.generate_content(
-            model=MODEL_NAME,
-            contents=contents,
-            config=config,
-        )
+        try:
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=contents,
+                config=config,
+            )
+        except Exception:
+            emit("Nifty500/Gemini", GeminiCalls=1, GeminiErrors=1)
+            raise
+        emit("Nifty500/Gemini", GeminiCalls=1, GeminiErrors=0)
+
         candidate = response.candidates[0]
         function_calls = [p.function_call for p in candidate.content.parts if p.function_call]
 

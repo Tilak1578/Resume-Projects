@@ -2,9 +2,12 @@
 
 Buffers records until it sees the BATCH_END marker, then writes the whole batch as one
 Parquet file plus a manifest, and only commits the Kafka offset after the write succeeds.
-This gives at-least-once delivery with idempotent persistence (NOT exactly-once —
+This gives at-least-once delivery with idempotent persistence (NOT exactly-once --
 if the consumer crashes after writing but before committing, it will reprocess the
 same batch on restart; the deterministic path + overwrite makes that safe, not silent).
+
+Day 29 hardening: duplicate events inside a batch are dropped (last record per ticker
+wins), so Bronze never holds duplicate rows even if the producer sends an event twice.
 
 Usage:
     python src/streaming/consumer.py            # run once, exit after one BATCH_END
@@ -77,6 +80,11 @@ def consume_one_batch(consumer: KafkaConsumer, s3) -> bool:
         if value.get("type") == "BATCH_END":
             trade_date = value["trade_date"]
             expected = value["record_count"]
+            received = len(buffer)
+            # Drop duplicate events: keep the last record per ticker.
+            buffer = list({r["ticker"]: r for r in buffer}.values())
+            if received != len(buffer):
+                print(f"Dropped {received - len(buffer)} duplicate event(s) in batch {trade_date}.")
             if len(buffer) != expected:
                 print(
                     f"WARNING: expected {expected} records, buffered {len(buffer)}. "
@@ -86,7 +94,7 @@ def consume_one_batch(consumer: KafkaConsumer, s3) -> bool:
             write_batch(s3, trade_date, buffer)
             # Commit only now, after the write has succeeded. If we crashed before
             # this line, restarting would re-read from the last committed offset
-            # and reprocess the batch — safe, because the path above is deterministic.
+            # and reprocess the batch -- safe, because the path above is deterministic.
             consumer.commit()
             print(f"Committed offset after batch {trade_date}.")
             return True

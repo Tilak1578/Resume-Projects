@@ -39,6 +39,7 @@ resource "aws_lambda_function" "mcp" {
   environment {
     variables = {
       DATA_BUCKET = aws_s3_bucket.data_lake.bucket
+      AUDIT_TABLE = aws_dynamodb_table.mcp_audit.name
     }
   }
 }

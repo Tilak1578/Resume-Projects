@@ -42,3 +42,8 @@ src/llm                    Gemini adapter
 dags/ cube/ dashboard/ tests/ infra/terraform/ .github/workflows/
 ```
 One last thing the plan asks for: a note in your README saying Kafka isn't strictly load-bearing here (this is a one-time historical replay, not a live feed) and that you're using a single partition as a deliberate simplification, not a scaling design. Add a short "Day 3" section to your README.md along those lines, in your own words — that's good practice for the write-ups later days ask for.
+
+##Dashboard
+'''
+streamlit run dashboard/app.py.
+'''

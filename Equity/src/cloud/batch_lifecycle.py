@@ -13,6 +13,11 @@ from datetime import datetime, timezone
 import boto3
 from botocore.exceptions import ClientError
 
+
+import pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
+from src.monitoring.metrics import emit
+
 REGION = "ap-southeast-2"
 BUCKET = "nifty500-equity-datalake-190382576646"
 WORKGROUP = "nifty500-equity-workgroup"
@@ -185,6 +190,7 @@ def record(d):
         "recorded_at": datetime.now(timezone.utc).isoformat(),
     }
     s3.put_object(Bucket=BUCKET, Key=keys(d)["marker"], Body=json.dumps(marker, indent=2).encode())
+    emit("Nifty500/Pipeline", PipelineSuccess=1, RowsIngested=silver + rejected)
     print(f"Recorded success: {marker}")
 
 
@@ -203,4 +209,8 @@ if __name__ == "__main__":
     ap.add_argument("step", choices=STEPS)
     ap.add_argument("--date", required=True)
     args = ap.parse_args()
-    STEPS[args.step](args.date)
+    try:
+        STEPS[args.step](args.date)
+    except (Exception, SystemExit):
+        emit("Nifty500/Pipeline", PipelineFailure=1)
+        raise
