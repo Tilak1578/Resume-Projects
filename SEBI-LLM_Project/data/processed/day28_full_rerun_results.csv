@@ -1,0 +1,81 @@
+id,category,expects_answer,old_status,new_status,new_reason
+Q001,scheme_categorization,True,answered,answered,passed all checks
+Q002,scheme_categorization,True,answered,answered,passed all checks
+Q003,scheme_categorization,True,abstained,answered,passed all checks
+Q004,scheme_categorization,True,abstained,abstained,layer 2: model found no supporting evidence
+Q005,scheme_categorization,True,answered,abstained,"layer 3: citation check failed {'supported': 0, 'invalid_ids': [], 'uncited': ['"
+Q006,scheme_categorization,True,abstained,answered,passed all checks
+Q007,scheme_categorization,True,abstained,abstained,layer 1: top rerank score -0.93 < 0.0
+Q008,scheme_categorization,True,answered,answered,passed all checks
+Q009,scheme_categorization,True,abstained,answered,passed all checks
+Q010,scheme_categorization,True,abstained,abstained,layer 2: model found no supporting evidence
+Q011,nav_valuation,True,answered,answered,passed all checks
+Q012,nav_valuation,True,abstained,answered,passed all checks
+Q013,nav_valuation,True,answered,answered,passed all checks
+Q014,nav_valuation,True,answered,answered,passed all checks
+Q015,nav_valuation,True,answered,answered,passed all checks
+Q016,nav_valuation,True,abstained,answered,passed all checks
+Q017,nav_valuation,True,answered,answered,passed all checks
+Q018,nav_valuation,True,answered,answered,passed all checks
+Q019,nav_valuation,True,abstained,abstained,layer 2: model found no supporting evidence
+Q020,nav_valuation,True,answered,answered,passed all checks
+Q021,investor_kyc,True,abstained,abstained,layer 2: model found no supporting evidence
+Q022,investor_kyc,True,answered,abstained,layer 2: model found no supporting evidence
+Q023,investor_kyc,True,answered,answered,passed all checks
+Q024,investor_kyc,True,abstained,abstained,layer 2: model found no supporting evidence
+Q025,investor_kyc,True,abstained,abstained,layer 1: top rerank score -0.43 < 0.0
+Q026,investor_kyc,True,abstained,answered,passed all checks
+Q027,investor_kyc,True,abstained,answered,passed all checks
+Q028,investor_kyc,True,abstained,answered,passed all checks
+Q029,investor_kyc,True,abstained,abstained,layer 1: top rerank score -1.21 < 0.0
+Q030,investor_kyc,True,abstained,abstained,layer 1: top rerank score -3.32 < 0.0
+Q031,advertisement_disclosure,True,answered,answered,passed all checks
+Q032,advertisement_disclosure,True,abstained,abstained,"layer 3: citation check failed {'supported': 0, 'invalid_ids': [], 'uncited': ["""
+Q033,advertisement_disclosure,True,answered,answered,passed all checks
+Q034,advertisement_disclosure,True,answered,answered,passed all checks
+Q035,advertisement_disclosure,True,answered,answered,passed all checks
+Q036,advertisement_disclosure,True,answered,answered,passed all checks
+Q037,advertisement_disclosure,True,answered,answered,passed all checks
+Q038,advertisement_disclosure,True,abstained,answered,passed all checks
+Q039,advertisement_disclosure,True,abstained,answered,passed all checks
+Q040,advertisement_disclosure,True,answered,answered,passed all checks
+Q041,risk_management,True,answered,answered,passed all checks
+Q042,risk_management,True,answered,answered,passed all checks
+Q043,risk_management,True,abstained,abstained,"layer 3: citation check failed {'supported': 0, 'invalid_ids': [], 'uncited': ["""
+Q044,risk_management,True,answered,answered,passed all checks
+Q045,risk_management,True,answered,answered,passed all checks
+Q046,risk_management,True,abstained,answered,passed all checks
+Q047,risk_management,True,abstained,answered,passed all checks
+Q048,risk_management,True,answered,answered,passed all checks
+Q049,risk_management,True,answered,answered,passed all checks
+Q050,risk_management,True,abstained,answered,passed all checks
+Q051,fees_exit_load,True,abstained,answered,passed all checks
+Q052,fees_exit_load,True,answered,answered,passed all checks
+Q053,fees_exit_load,True,answered,answered,passed all checks
+Q054,fees_exit_load,True,abstained,abstained,layer 2: model found no supporting evidence
+Q055,fees_exit_load,True,abstained,abstained,layer 2: model found no supporting evidence
+Q056,fees_exit_load,True,abstained,abstained,layer 1: top rerank score -3.45 < 0.0
+Q057,fees_exit_load,True,abstained,abstained,layer 2: model found no supporting evidence
+Q058,fees_exit_load,True,abstained,answered,passed all checks
+Q059,fees_exit_load,True,abstained,answered,passed all checks
+Q060,fees_exit_load,True,abstained,abstained,layer 1: top rerank score -2.70 < 0.0
+Q061,out_of_scope,False,abstained,abstained,layer 2: model found no supporting evidence
+Q062,out_of_scope,False,abstained,abstained,layer 1: top rerank score -1.02 < 0.0
+Q063,out_of_scope,False,abstained,abstained,layer 1: top rerank score -0.83 < 0.0
+Q064,out_of_scope,False,abstained,abstained,layer 1: top rerank score -2.17 < 0.0
+Q065,out_of_scope,False,answered,answered,passed all checks
+Q066,out_of_scope,False,abstained,abstained,layer 2: model found no supporting evidence
+Q067,out_of_scope,False,abstained,abstained,layer 1: top rerank score -8.88 < 0.0
+Q068,out_of_scope,False,abstained,abstained,layer 1: top rerank score -5.99 < 0.0
+Q069,insufficient_evidence,False,abstained,abstained,layer 1: top rerank score -0.66 < 0.0
+Q070,insufficient_evidence,False,abstained,answered,passed all checks
+Q071,scheme_categorization,True,abstained,answered,passed all checks
+Q072,scheme_categorization,True,answered,answered,passed all checks
+Q073,nav_valuation,True,answered,answered,passed all checks
+Q074,nav_valuation,True,abstained,abstained,layer 2: model found no supporting evidence
+Q075,investor_kyc,True,abstained,abstained,"layer 3: citation check failed {'supported': 0, 'invalid_ids': [], 'uncited': []"
+Q076,investor_kyc,True,abstained,abstained,layer 2: model found no supporting evidence
+Q077,advertisement_disclosure,True,answered,answered,passed all checks
+Q078,risk_management,True,abstained,answered,passed all checks
+Q079,fees_exit_load,True,abstained,answered,passed all checks
+Q080,out_of_scope,False,abstained,abstained,layer 2: model found no supporting evidence

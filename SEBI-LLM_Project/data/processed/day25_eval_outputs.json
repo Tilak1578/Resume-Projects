@@ -1,0 +1,1750 @@
+{
+  "base": [
+    [
+      "What are the applicable SEBI norms regarding scheme classification for solution-oriented mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about scheme classification for solution-oriented mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern scheme classification for solution-oriented mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for scheme classification for solution-oriented mutual fund schemes",
+      "{\n  \"scheme_classification\": \"short snake_case category label\",\n  \"scheme_type\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding scheme classification for index mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about scheme classification for index mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern scheme classification for index mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for scheme classification for index mutual fund schemes",
+      "{\n  \"scheme_classification\": \"short snake_case category label\",\n  \"scheme_type\": \"short snake_case category label\",\n  \"scheme_name\": \"short snake_case category label\",\n  \"scheme_description\": \"short snake_case category label\",\n  \"scheme_type_description\": \"short snake_case category label\",\n  \"scheme_name_description\": \"short snake_case category label\",\n  \"scheme_description_description\": \"short snake_case category label\",\n  \"scheme_type_description_description\": \"short snake_case category label\",\n  \"scheme_name_description_description\": \"short snake_case category label\",\n  \"scheme_classification_description\": \"short snake_case category label\",\n  \"scheme_type_classification_description\": \"short snake_case category label\",\n  \"scheme_name_classification_description\": \"short snake_case category label\",\n  \"scheme_description_classification",
+      null
+    ],
+    [
+      "What is the definition of a mid cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what does a mid cap fund under SEBI scheme categorization mean",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "How does SEBI define a mid cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what is a mid cap fund under SEBI scheme categorization",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the definition of a multi cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what does a multi cap fund under SEBI scheme categorization mean",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "How does SEBI define a multi cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\n  \"topic\": \"SEBI definition of multi cap fund under SEBI scheme categorization\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what is a multi cap fund under SEBI scheme categorization",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the definition of a flexi cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what does a flexi cap fund under SEBI scheme categorization mean",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "How does SEBI define a flexi cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what is a flexi cap fund under SEBI scheme categorization",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What were the SEBI norms regarding scheme categorization of hybrid schemes prior to the latest amendment?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what used to be the rule for scheme categorization of hybrid schemes before it changed",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the superseded circular, what provisions governed scheme categorization of hybrid schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what was the old rule for scheme categorization of hybrid schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the prescribed procedure for NAV cut-off time applicability for gilt fund subscriptions?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "how does NAV cut-off time applicability for gilt fund subscriptions actually work",
+      "{\n  \"nav_cut_off_time_applicability\": \"latest\",\n  \"nav_cut_off_time_applicability_reason\": \"latest\"\n}",
+      null
+    ],
+    [
+      "What is the step-by-step process mandated by SEBI for NAV cut-off time applicability for gilt fund subscriptions?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "how does NAV cut-off time applicability for gilt fund subscriptions happen",
+      "{\n  \"nav_cut_off_time_applicability\": \"latest\",\n  \"nav_cut_off_time_applicability_reason\": \"latest\"\n}",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding valuation of government securities held by mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about valuation of government securities held by mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern valuation of government securities held by mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for valuation of government securities held by mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding valuation of equity shares held by mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about valuation of equity shares held by mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern valuation of equity shares held by mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for valuation of equity shares held by mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What were the SEBI norms regarding NAV disclosure requirements for liquid fund schemes prior to the latest amendment?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what used to be the rule for NAV disclosure requirements for liquid fund schemes before it changed",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the superseded circular, what provisions governed NAV disclosure requirements for liquid fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what was the old rule for NAV disclosure requirements for liquid fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding print advertisement content for mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about print advertisement content for mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern print advertisement content for mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for print advertisement content for mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What were the SEBI norms regarding print advertisement guidelines for mutual fund schemes prior to the latest amendment?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what used to be the rule for print advertisement guidelines for mutual fund schemes before it changed",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the superseded circular, what provisions governed print advertisement guidelines for mutual fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what was the old rule for print advertisement guidelines for mutual fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding stress testing requirements for equity fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about stress testing requirements for equity fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern stress testing requirements for equity fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for stress testing requirements for equity fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the prescribed procedure for managing interest rate risk in a mutual fund portfolio?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "how does managing interest rate risk in a mutual fund portfolio actually work",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the step-by-step process mandated by SEBI for managing interest rate risk in a mutual fund portfolio?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "how does managing interest rate risk in a mutual fund portfolio happen",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What is the definition of Value at Risk as disclosed for a mutual fund scheme as per SEBI regulations?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what does Value at Risk as disclosed for a mutual fund scheme mean",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "How does SEBI define Value at Risk as disclosed for a mutual fund scheme under the applicable circular?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "what is Value at Risk as disclosed for a mutual fund scheme",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What are the applicable SEBI norms regarding exit load applicable on hybrid fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats the rule about exit load applicable on hybrid fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern exit load applicable on hybrid fund schemes?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "whats allowed for exit load applicable on hybrid fund schemes",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Will the stock market crash next month?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "will the stock market crash next month?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "Which bank gives the best fixed deposit interest rate?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "which bank gives the best fixed deposit interest rate?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "How does this work?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "how does this work?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ],
+    [
+      "What should I know before investing?",
+      "Before investing, it's important to understand the following key points:\n\n1. **Understand the investment product**: Familiarize yourself with the investment product, its features, and its risks.\n\n2. **Understand the investment strategy**: Understand the investment strategy and how it aligns with your goals and risk tolerance.\n\n3. **Understand the investment's performance**: Understand how the investment has performed in the past and how it is expected to perform in the future.\n\n4. **Understand the investment's risks**: Understand the risks associated with the investment, including potential losses and fees.\n\n5. **Understand the investment's fees**: Understand the fees associated with the investment, including management fees, transaction fees, and other costs.\n\n6. **Understand the investment's regulatory requirements**: Understand the regulatory requirements for the investment, including any regulatory requirements for the investment product, such as the investment's issuer, issuer's issuer, or issuer's issuer's issuer.\n\n7. **Understand",
+      null
+    ],
+    [
+      "what should i know before investing?",
+      "{\n  \"topic\": \"short snake_case label for the subject\",\n  \"intent\": \"one of: norm_lookup, procedure_lookup, definition_lookup, out_of_scope\",\n  \"entities\": [\"1 to 4 key regulatory terms or products, as natural phrases\"],\n  \"authority\": \"SEBI, unless another regulator is explicitly named\",\n  \"document_category\": \"short snake_case category label\",\n  \"date_constraint\": \"latest, unless the user explicitly asks about old/historical rules\",\n  \"keywords\": [\"2 to 5 literal search terms\"]\n}",
+      null
+    ]
+  ],
+  "finetuned": [
+    [
+      "What are the applicable SEBI norms regarding scheme classification for solution-oriented mutual fund schemes?",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"solution-oriented mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"solution-oriented\", \"mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "solution-oriented mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "solution-oriented",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats the rule about scheme classification for solution-oriented mutual fund schemes",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"solution-oriented\", \"mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "solution-oriented",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern scheme classification for solution-oriented mutual fund schemes?",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"solution-oriented mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"solution-oriented\", \"mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "solution-oriented mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "solution-oriented",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats allowed for scheme classification for solution-oriented mutual fund schemes",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"solution-oriented mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"solution-oriented mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "solution-oriented mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "solution-oriented mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding scheme classification for index mutual fund schemes?",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"index mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"index mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats the rule about scheme classification for index mutual fund schemes",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"index mutual fund scheme\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "index mutual fund scheme"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern scheme classification for index mutual fund schemes?",
+      "{\"topic\": \"scheme_classification_regulation\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"index mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification_regulation\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"index mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification_regulation",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification_regulation",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats allowed for scheme classification for index mutual fund schemes",
+      "{\"topic\": \"scheme_classification\", \"intent\": \"norm_lookup\", \"entities\": [\"scheme classification\", \"index mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_classification\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme classification\", \"index mutual fund schemes\"]}",
+      {
+        "topic": "scheme_classification",
+        "intent": "norm_lookup",
+        "entities": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_classification",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme classification",
+          "index mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "What is the definition of a mid cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\"topic\": \"mid cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"mid cap\", \"SEBI\"], \"authority\": \"SEBI\", \"document_category\": \"mid cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"mid cap\", \"SEBI\"]}",
+      {
+        "topic": "mid cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "mid cap",
+          "SEBI"
+        ],
+        "authority": "SEBI",
+        "document_category": "mid cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "mid cap",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what does a mid cap fund under SEBI scheme categorization mean",
+      "{\"topic\": \"mid cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"mid cap\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"mid cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"mid cap\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "mid cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "mid cap",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "mid cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "mid cap",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "How does SEBI define a mid cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\"topic\": \"mid cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"mid cap\", \"circular\"], \"authority\": \"SEBI\", \"document_category\": \"circular\", \"date_constraint\": \"latest\", \"keywords\": [\"mid cap\", \"circular\"]}",
+      {
+        "topic": "mid cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "mid cap",
+          "circular"
+        ],
+        "authority": "SEBI",
+        "document_category": "circular",
+        "date_constraint": "latest",
+        "keywords": [
+          "mid cap",
+          "circular"
+        ]
+      }
+    ],
+    [
+      "what is a mid cap fund under SEBI scheme categorization",
+      "{\"topic\": \"mid cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"mid cap\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"mid cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"mid cap\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "mid cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "mid cap",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "mid cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "mid cap",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "What is the definition of a multi cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\"topic\": \"SEBI_definition_of_multi_cap_fund\", \"intent\": \"definition_lookup\", \"entities\": [\"multi cap fund\", \"SEBI\"], \"authority\": \"SEBI\", \"document_category\": \"SEBI_definition_of_multi_cap_fund\", \"date_constraint\": \"latest\", \"keywords\": [\"multi cap fund\", \"SEBI\"]}",
+      {
+        "topic": "SEBI_definition_of_multi_cap_fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "multi cap fund",
+          "SEBI"
+        ],
+        "authority": "SEBI",
+        "document_category": "SEBI_definition_of_multi_cap_fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "multi cap fund",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what does a multi cap fund under SEBI scheme categorization mean",
+      "{\"topic\": \"SEBI_CATEGORY_MULTI_CAP_FUND\", \"intent\": \"norm_lookup\", \"entities\": [\"SEBI\", \"multi cap fund\"], \"authority\": \"SEBI\", \"document_category\": \"SEBI_CATEGORY_MULTI_CAP_FUND\", \"date_constraint\": \"latest\", \"keywords\": [\"SEBI\", \"multi cap fund\"]}",
+      {
+        "topic": "SEBI_CATEGORY_MULTI_CAP_FUND",
+        "intent": "norm_lookup",
+        "entities": [
+          "SEBI",
+          "multi cap fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "SEBI_CATEGORY_MULTI_CAP_FUND",
+        "date_constraint": "latest",
+        "keywords": [
+          "SEBI",
+          "multi cap fund"
+        ]
+      }
+    ],
+    [
+      "How does SEBI define a multi cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\"topic\": \"multi_cap_fund\", \"intent\": \"definition_lookup\", \"entities\": [\"multi cap fund\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"multi_cap_fund_definition\", \"date_constraint\": \"latest\", \"keywords\": [\"multi cap fund\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "multi_cap_fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "multi cap fund",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "multi_cap_fund_definition",
+        "date_constraint": "latest",
+        "keywords": [
+          "multi cap fund",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "what is a multi cap fund under SEBI scheme categorization",
+      "{\"topic\": \"SEBI_MULTI_CAP_FUND\", \"intent\": \"norm_lookup\", \"entities\": [\"SEBI\", \"multi cap fund\"], \"authority\": \"SEBI\", \"document_category\": \"SEBI_MULTI_CAP_FUND\", \"date_constraint\": \"latest\", \"keywords\": [\"SEBI\", \"multi cap fund\"]}",
+      {
+        "topic": "SEBI_MULTI_CAP_FUND",
+        "intent": "norm_lookup",
+        "entities": [
+          "SEBI",
+          "multi cap fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "SEBI_MULTI_CAP_FUND",
+        "date_constraint": "latest",
+        "keywords": [
+          "SEBI",
+          "multi cap fund"
+        ]
+      }
+    ],
+    [
+      "What is the definition of a flexi cap fund under SEBI scheme categorization as per SEBI regulations?",
+      "{\"topic\": \"flexi cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"flexi cap fund\", \"SEBI\"], \"authority\": \"SEBI\", \"document_category\": \"flexi cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"flexi cap fund\", \"SEBI\"]}",
+      {
+        "topic": "flexi cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "flexi cap fund",
+          "SEBI"
+        ],
+        "authority": "SEBI",
+        "document_category": "flexi cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "flexi cap fund",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what does a flexi cap fund under SEBI scheme categorization mean",
+      "{\"topic\": \"flexi cap fund\", \"intent\": \"norm_lookup\", \"entities\": [\"flexi cap fund\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"flexi cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"flexi cap fund\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "flexi cap fund",
+        "intent": "norm_lookup",
+        "entities": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "flexi cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "How does SEBI define a flexi cap fund under SEBI scheme categorization under the applicable circular?",
+      "{\"topic\": \"flexi cap fund\", \"intent\": \"definition_lookup\", \"entities\": [\"flexi cap fund\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"flexi cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"flexi cap fund\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "flexi cap fund",
+        "intent": "definition_lookup",
+        "entities": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "flexi cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "what is a flexi cap fund under SEBI scheme categorization",
+      "{\"topic\": \"flexi cap fund\", \"intent\": \"norm_lookup\", \"entities\": [\"flexi cap fund\", \"SEBI scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"flexi cap fund\", \"date_constraint\": \"latest\", \"keywords\": [\"flexi cap fund\", \"SEBI scheme categorization\"]}",
+      {
+        "topic": "flexi cap fund",
+        "intent": "norm_lookup",
+        "entities": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "flexi cap fund",
+        "date_constraint": "latest",
+        "keywords": [
+          "flexi cap fund",
+          "SEBI scheme categorization"
+        ]
+      }
+    ],
+    [
+      "What were the SEBI norms regarding scheme categorization of hybrid schemes prior to the latest amendment?",
+      "{\"topic\": \"hybrid_scheme_categorization\", \"intent\": \"norm_lookup\", \"entities\": [\"hybrid\", \"scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_scheme_categorization\", \"date_constraint\": \"latest\", \"keywords\": [\"hybrid\", \"scheme categorization\", \"latest amendment\"]}",
+      {
+        "topic": "hybrid_scheme_categorization",
+        "intent": "norm_lookup",
+        "entities": [
+          "hybrid",
+          "scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_scheme_categorization",
+        "date_constraint": "latest",
+        "keywords": [
+          "hybrid",
+          "scheme categorization",
+          "latest amendment"
+        ]
+      }
+    ],
+    [
+      "what used to be the rule for scheme categorization of hybrid schemes before it changed",
+      "{\"topic\": \"hybrid_scheme_categorization\", \"intent\": \"definition_lookup\", \"entities\": [\"hybrid scheme\", \"scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_scheme_categorization\", \"date_constraint\": \"latest\", \"keywords\": [\"hybrid scheme\", \"scheme categorization\"]}",
+      {
+        "topic": "hybrid_scheme_categorization",
+        "intent": "definition_lookup",
+        "entities": [
+          "hybrid scheme",
+          "scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_scheme_categorization",
+        "date_constraint": "latest",
+        "keywords": [
+          "hybrid scheme",
+          "scheme categorization"
+        ]
+      }
+    ],
+    [
+      "Under the superseded circular, what provisions governed scheme categorization of hybrid schemes?",
+      "{\"topic\": \"scheme_categorization\", \"intent\": \"definition_lookup\", \"entities\": [\"scheme categorization\", \"hybrid schemes\"], \"authority\": \"SEBI\", \"document_category\": \"scheme_categorization\", \"date_constraint\": \"latest\", \"keywords\": [\"scheme categorization\", \"hybrid schemes\"]}",
+      {
+        "topic": "scheme_categorization",
+        "intent": "definition_lookup",
+        "entities": [
+          "scheme categorization",
+          "hybrid schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "scheme_categorization",
+        "date_constraint": "latest",
+        "keywords": [
+          "scheme categorization",
+          "hybrid schemes"
+        ]
+      }
+    ],
+    [
+      "what was the old rule for scheme categorization of hybrid schemes",
+      "{\"topic\": \"hybrid_scheme_categorization\", \"intent\": \"definition_lookup\", \"entities\": [\"hybrid scheme\", \"scheme categorization\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_scheme_categorization\", \"date_constraint\": \"latest\", \"keywords\": [\"hybrid scheme\", \"scheme categorization\"]}",
+      {
+        "topic": "hybrid_scheme_categorization",
+        "intent": "definition_lookup",
+        "entities": [
+          "hybrid scheme",
+          "scheme categorization"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_scheme_categorization",
+        "date_constraint": "latest",
+        "keywords": [
+          "hybrid scheme",
+          "scheme categorization"
+        ]
+      }
+    ],
+    [
+      "What is the prescribed procedure for NAV cut-off time applicability for gilt fund subscriptions?",
+      "{\"topic\": \"nav_cut_off_time_applicability\", \"intent\": \"norm_lookup\", \"entities\": [\"nav_cut_off_time\", \"gilt fund\"], \"authority\": \"SEBI\", \"document_category\": \"navigation_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_cut_off_time\", \"gilt fund\"]}",
+      {
+        "topic": "nav_cut_off_time_applicability",
+        "intent": "norm_lookup",
+        "entities": [
+          "nav_cut_off_time",
+          "gilt fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "navigation_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_cut_off_time",
+          "gilt fund"
+        ]
+      }
+    ],
+    [
+      "how does NAV cut-off time applicability for gilt fund subscriptions actually work",
+      "{\"topic\": \"nav_cut_off_applicability\", \"intent\": \"norm_lookup\", \"entities\": [\"NAV\", \"gilt fund\"], \"authority\": \"SEBI\", \"document_category\": \"navigation_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"NAV\", \"cut-off\", \"applicability\"]}",
+      {
+        "topic": "nav_cut_off_applicability",
+        "intent": "norm_lookup",
+        "entities": [
+          "NAV",
+          "gilt fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "navigation_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "NAV",
+          "cut-off",
+          "applicability"
+        ]
+      }
+    ],
+    [
+      "What is the step-by-step process mandated by SEBI for NAV cut-off time applicability for gilt fund subscriptions?",
+      "{\"topic\": \"nav_cut_off_applicability\", \"intent\": \"norm_lookup\", \"entities\": [\"nav_cut_off_applicability\", \"gilt fund\"], \"authority\": \"SEBI\", \"document_category\": \"navigation_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_cut_off_applicability\", \"gilt fund\"]}",
+      {
+        "topic": "nav_cut_off_applicability",
+        "intent": "norm_lookup",
+        "entities": [
+          "nav_cut_off_applicability",
+          "gilt fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "navigation_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_cut_off_applicability",
+          "gilt fund"
+        ]
+      }
+    ],
+    [
+      "how does NAV cut-off time applicability for gilt fund subscriptions happen",
+      "{\"topic\": \"nav_cut_off_applicability\", \"intent\": \"norm_lookup\", \"entities\": [\"NAV\", \"gilt fund\"], \"authority\": \"SEBI\", \"document_category\": \"navigation_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"NAV\", \"cut-off\", \"applicability\"]}",
+      {
+        "topic": "nav_cut_off_applicability",
+        "intent": "norm_lookup",
+        "entities": [
+          "NAV",
+          "gilt fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "navigation_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "NAV",
+          "cut-off",
+          "applicability"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding valuation of government securities held by mutual fund schemes?",
+      "{\"topic\": \"valuation_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"valuation\", \"government securities\", \"valuation norms\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_norms\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation norms\", \"government securities\", \"valuation norms\"]}",
+      {
+        "topic": "valuation_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "valuation",
+          "government securities",
+          "valuation norms"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_norms",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation norms",
+          "government securities",
+          "valuation norms"
+        ]
+      }
+    ],
+    [
+      "whats the rule about valuation of government securities held by mutual fund schemes",
+      "{\"topic\": \"valuation_of_government_securities\", \"intent\": \"definition_lookup\", \"entities\": [\"valuation\", \"government securities\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_of_government_securities\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"government securities\"]}",
+      {
+        "topic": "valuation_of_government_securities",
+        "intent": "definition_lookup",
+        "entities": [
+          "valuation",
+          "government securities"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_of_government_securities",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "government securities"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern valuation of government securities held by mutual fund schemes?",
+      "{\"topic\": \"valuation_of_government_securities\", \"intent\": \"procedure_lookup\", \"entities\": [\"valuation\", \"government securities\", \"valuation_of_securities\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_of_securities\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"government securities\", \"valuation_of_securities\"]}",
+      {
+        "topic": "valuation_of_government_securities",
+        "intent": "procedure_lookup",
+        "entities": [
+          "valuation",
+          "government securities",
+          "valuation_of_securities"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_of_securities",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "government securities",
+          "valuation_of_securities"
+        ]
+      }
+    ],
+    [
+      "whats allowed for valuation of government securities held by mutual fund schemes",
+      "{\"topic\": \"valuation_of_government_securities\", \"intent\": \"definition_lookup\", \"entities\": [\"valuation\", \"government securities\", \"valuation_of_securities\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_of_securities\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"government securities\", \"valuation_of_securities\"]}",
+      {
+        "topic": "valuation_of_government_securities",
+        "intent": "definition_lookup",
+        "entities": [
+          "valuation",
+          "government securities",
+          "valuation_of_securities"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_of_securities",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "government securities",
+          "valuation_of_securities"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding valuation of equity shares held by mutual fund schemes?",
+      "{\"topic\": \"valuation_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"valuation\", \"equity shares\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_norms\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"equity shares\", \"SEBI\"]}",
+      {
+        "topic": "valuation_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "valuation",
+          "equity shares"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_norms",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "equity shares",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "whats the rule about valuation of equity shares held by mutual fund schemes",
+      "{\"topic\": \"valuation_of_equity_shares\", \"intent\": \"definition_lookup\", \"entities\": [\"valuation\", \"equity\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_of_equity_shares\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"equity\"]}",
+      {
+        "topic": "valuation_of_equity_shares",
+        "intent": "definition_lookup",
+        "entities": [
+          "valuation",
+          "equity"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_of_equity_shares",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "equity"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern valuation of equity shares held by mutual fund schemes?",
+      "{\"topic\": \"equity_share_valuation\", \"intent\": \"procedure_lookup\", \"entities\": [\"equity share\", \"valuation\"], \"authority\": \"SEBI\", \"document_category\": \"equity_share_valuation\", \"date_constraint\": \"latest\", \"keywords\": [\"equity share\", \"valuation\"]}",
+      {
+        "topic": "equity_share_valuation",
+        "intent": "procedure_lookup",
+        "entities": [
+          "equity share",
+          "valuation"
+        ],
+        "authority": "SEBI",
+        "document_category": "equity_share_valuation",
+        "date_constraint": "latest",
+        "keywords": [
+          "equity share",
+          "valuation"
+        ]
+      }
+    ],
+    [
+      "whats allowed for valuation of equity shares held by mutual fund schemes",
+      "{\"topic\": \"valuation_of_equity_shares\", \"intent\": \"definition_lookup\", \"entities\": [\"valuation\", \"equity shares\"], \"authority\": \"SEBI\", \"document_category\": \"valuation_of_equity_shares\", \"date_constraint\": \"latest\", \"keywords\": [\"valuation\", \"equity shares\", \"valuation_of_equity_shares\"]}",
+      {
+        "topic": "valuation_of_equity_shares",
+        "intent": "definition_lookup",
+        "entities": [
+          "valuation",
+          "equity shares"
+        ],
+        "authority": "SEBI",
+        "document_category": "valuation_of_equity_shares",
+        "date_constraint": "latest",
+        "keywords": [
+          "valuation",
+          "equity shares",
+          "valuation_of_equity_shares"
+        ]
+      }
+    ],
+    [
+      "What were the SEBI norms regarding NAV disclosure requirements for liquid fund schemes prior to the latest amendment?",
+      "{\"topic\": \"nav_disclosure_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"nav_disclosure\", \"liquid fund\", \"SEBI\"], \"authority\": \"SEBI\", \"document_category\": \"nav_disclosure_norms\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_disclosure\", \"liquid fund\", \"SEBI\"]}",
+      {
+        "topic": "nav_disclosure_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "nav_disclosure",
+          "liquid fund",
+          "SEBI"
+        ],
+        "authority": "SEBI",
+        "document_category": "nav_disclosure_norms",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_disclosure",
+          "liquid fund",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what used to be the rule for NAV disclosure requirements for liquid fund schemes before it changed",
+      "{\"topic\": \"nav_disclosure_rules\", \"intent\": \"norm_lookup\", \"entities\": [\"nav_disclosure_rules\", \"liquid_fund_scheme\"], \"authority\": \"SEBI\", \"document_category\": \"nav_disclosure_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_disclosure_rules\", \"liquid_fund_scheme\"]}",
+      {
+        "topic": "nav_disclosure_rules",
+        "intent": "norm_lookup",
+        "entities": [
+          "nav_disclosure_rules",
+          "liquid_fund_scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "nav_disclosure_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_disclosure_rules",
+          "liquid_fund_scheme"
+        ]
+      }
+    ],
+    [
+      "Under the superseded circular, what provisions governed NAV disclosure requirements for liquid fund schemes?",
+      "{\"topic\": \"nav_disclosure_provision_regulatory_clause\", \"intent\": \"procedure_lookup\", \"entities\": [\"nav_disclosure\", \"liquid fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"nav_disclosure_provision_regulatory_clause\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_disclosure\", \"liquid fund scheme\", \"nav_disclosure_provision\", \"nav_disclosure_regulatory_clause\"]}",
+      {
+        "topic": "nav_disclosure_provision_regulatory_clause",
+        "intent": "procedure_lookup",
+        "entities": [
+          "nav_disclosure",
+          "liquid fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "nav_disclosure_provision_regulatory_clause",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_disclosure",
+          "liquid fund scheme",
+          "nav_disclosure_provision",
+          "nav_disclosure_regulatory_clause"
+        ]
+      }
+    ],
+    [
+      "what was the old rule for NAV disclosure requirements for liquid fund schemes",
+      "{\"topic\": \"nav_disclosure_old_rule\", \"intent\": \"norm_lookup\", \"entities\": [\"nav_disclosure\", \"liquid fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"nav_disclosure_old_rule\", \"date_constraint\": \"latest\", \"keywords\": [\"nav_disclosure\", \"liquid fund scheme\"]}",
+      {
+        "topic": "nav_disclosure_old_rule",
+        "intent": "norm_lookup",
+        "entities": [
+          "nav_disclosure",
+          "liquid fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "nav_disclosure_old_rule",
+        "date_constraint": "latest",
+        "keywords": [
+          "nav_disclosure",
+          "liquid fund scheme"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding print advertisement content for mutual fund schemes?",
+      "{\"topic\": \"print_advertisement_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"print advertisement\", \"mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"print_advertisement_norms\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement\", \"mutual fund schemes\"]}",
+      {
+        "topic": "print_advertisement_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "print advertisement",
+          "mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "print_advertisement_norms",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats the rule about print advertisement content for mutual fund schemes",
+      "{\"topic\": \"print_advertisement_content_rule\", \"intent\": \"norm_lookup\", \"entities\": [\"print advertisement content\", \"mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_fund_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement content\", \"mutual fund schemes\"]}",
+      {
+        "topic": "print_advertisement_content_rule",
+        "intent": "norm_lookup",
+        "entities": [
+          "print advertisement content",
+          "mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_fund_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement content",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern print advertisement content for mutual fund schemes?",
+      "{\"topic\": \"print advertisement content\", \"intent\": \"procedure_lookup\", \"entities\": [\"print advertisement\", \"mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"regulatory_compliance\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement\", \"mutual fund schemes\"]}",
+      {
+        "topic": "print advertisement content",
+        "intent": "procedure_lookup",
+        "entities": [
+          "print advertisement",
+          "mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "regulatory_compliance",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "whats allowed for print advertisement content for mutual fund schemes",
+      "{\"topic\": \"print_advertisement_content\", \"intent\": \"norm_lookup\", \"entities\": [\"print advertisement\", \"mutual fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_fund_advertisement_content\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement\", \"mutual fund scheme\"]}",
+      {
+        "topic": "print_advertisement_content",
+        "intent": "norm_lookup",
+        "entities": [
+          "print advertisement",
+          "mutual fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_fund_advertisement_content",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement",
+          "mutual fund scheme"
+        ]
+      }
+    ],
+    [
+      "What were the SEBI norms regarding print advertisement guidelines for mutual fund schemes prior to the latest amendment?",
+      "{\"topic\": \"print advertisement guidelines\", \"intent\": \"norm_lookup\", \"entities\": [\"print advertisement guidelines\", \"mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"mutual fund regulations\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement guidelines\", \"mutual fund schemes\"]}",
+      {
+        "topic": "print advertisement guidelines",
+        "intent": "norm_lookup",
+        "entities": [
+          "print advertisement guidelines",
+          "mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual fund regulations",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement guidelines",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "what used to be the rule for print advertisement guidelines for mutual fund schemes before it changed",
+      "{\"topic\": \"advertising_guidelines\", \"intent\": \"definition_lookup\", \"entities\": [\"advertising guidelines\", \"print advertisement guidelines\"], \"authority\": \"SEBI\", \"document_category\": \"advertising_guidelines\", \"date_constraint\": \"latest\", \"keywords\": [\"advertising guidelines\", \"print advertisement guidelines\"]}",
+      {
+        "topic": "advertising_guidelines",
+        "intent": "definition_lookup",
+        "entities": [
+          "advertising guidelines",
+          "print advertisement guidelines"
+        ],
+        "authority": "SEBI",
+        "document_category": "advertising_guidelines",
+        "date_constraint": "latest",
+        "keywords": [
+          "advertising guidelines",
+          "print advertisement guidelines"
+        ]
+      }
+    ],
+    [
+      "Under the superseded circular, what provisions governed print advertisement guidelines for mutual fund schemes?",
+      "{\"topic\": \"print advertisement guidelines\", \"intent\": \"procedure_lookup\", \"entities\": [\"print advertisement guidelines\", \"circular\"], \"authority\": \"SEBI\", \"document_category\": \"regulatory_guidance\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement guidelines\", \"circular\"]}",
+      {
+        "topic": "print advertisement guidelines",
+        "intent": "procedure_lookup",
+        "entities": [
+          "print advertisement guidelines",
+          "circular"
+        ],
+        "authority": "SEBI",
+        "document_category": "regulatory_guidance",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement guidelines",
+          "circular"
+        ]
+      }
+    ],
+    [
+      "what was the old rule for print advertisement guidelines for mutual fund schemes",
+      "{\"topic\": \"print_advertisement_guidelines\", \"intent\": \"definition_lookup\", \"entities\": [\"print advertisement guidelines\", \"mutual fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_fund_guidelines\", \"date_constraint\": \"latest\", \"keywords\": [\"print advertisement guidelines\", \"mutual fund schemes\"]}",
+      {
+        "topic": "print_advertisement_guidelines",
+        "intent": "definition_lookup",
+        "entities": [
+          "print advertisement guidelines",
+          "mutual fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_fund_guidelines",
+        "date_constraint": "latest",
+        "keywords": [
+          "print advertisement guidelines",
+          "mutual fund schemes"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding stress testing requirements for equity fund schemes?",
+      "{\"topic\": \"stress_testing_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"stress testing\", \"equity fund\"], \"authority\": \"SEBI\", \"document_category\": \"equity_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"stress testing\", \"equity fund\"]}",
+      {
+        "topic": "stress_testing_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "stress testing",
+          "equity fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "equity_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "stress testing",
+          "equity fund"
+        ]
+      }
+    ],
+    [
+      "whats the rule about stress testing requirements for equity fund schemes",
+      "{\"topic\": \"stress_testing_requirements\", \"intent\": \"norm_lookup\", \"entities\": [\"stress testing\", \"equity fund\"], \"authority\": \"SEBI\", \"document_category\": \"equity_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"stress testing\", \"equity fund\"]}",
+      {
+        "topic": "stress_testing_requirements",
+        "intent": "norm_lookup",
+        "entities": [
+          "stress testing",
+          "equity fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "equity_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "stress testing",
+          "equity fund"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern stress testing requirements for equity fund schemes?",
+      "{\"topic\": \"stress_testing_regulations\", \"intent\": \"norm_lookup\", \"entities\": [\"stress testing\", \"equity fund\"], \"authority\": \"SEBI\", \"document_category\": \"stress_testing_regulations\", \"date_constraint\": \"latest\", \"keywords\": [\"stress testing\", \"equity fund\"]}",
+      {
+        "topic": "stress_testing_regulations",
+        "intent": "norm_lookup",
+        "entities": [
+          "stress testing",
+          "equity fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "stress_testing_regulations",
+        "date_constraint": "latest",
+        "keywords": [
+          "stress testing",
+          "equity fund"
+        ]
+      }
+    ],
+    [
+      "whats allowed for stress testing requirements for equity fund schemes",
+      "{\"topic\": \"stress_testing_requirements\", \"intent\": \"norm_lookup\", \"entities\": [\"stress testing\", \"equity fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"equity_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"stress testing\", \"equity fund schemes\"]}",
+      {
+        "topic": "stress_testing_requirements",
+        "intent": "norm_lookup",
+        "entities": [
+          "stress testing",
+          "equity fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "equity_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "stress testing",
+          "equity fund schemes"
+        ]
+      }
+    ],
+    [
+      "What is the prescribed procedure for managing interest rate risk in a mutual fund portfolio?",
+      "{\"topic\": \"interest_rate_risk_management\", \"intent\": \"procedure_lookup\", \"entities\": [\"interest rate risk\", \"mutual fund\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_fund_regulatory_compliance\", \"date_constraint\": \"latest\", \"keywords\": [\"interest rate risk\", \"mutual fund\", \"risk management\"]}",
+      {
+        "topic": "interest_rate_risk_management",
+        "intent": "procedure_lookup",
+        "entities": [
+          "interest rate risk",
+          "mutual fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_fund_regulatory_compliance",
+        "date_constraint": "latest",
+        "keywords": [
+          "interest rate risk",
+          "mutual fund",
+          "risk management"
+        ]
+      }
+    ],
+    [
+      "how does managing interest rate risk in a mutual fund portfolio actually work",
+      "{\"topic\": \"interest_rate_risk\", \"intent\": \"norm_lookup\", \"entities\": [\"interest rate risk\", \"mutual fund\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"interest rate risk\", \"mutual fund\"]}",
+      {
+        "topic": "interest_rate_risk",
+        "intent": "norm_lookup",
+        "entities": [
+          "interest rate risk",
+          "mutual fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "interest rate risk",
+          "mutual fund"
+        ]
+      }
+    ],
+    [
+      "What is the step-by-step process mandated by SEBI for managing interest rate risk in a mutual fund portfolio?",
+      "{\"topic\": \"interest_rate_risk_management\", \"intent\": \"norm_lookup\", \"entities\": [\"interest rate risk\", \"mutual fund\"], \"authority\": \"SEBI\", \"document_category\": \"interest_rate_risk_management\", \"date_constraint\": \"latest\", \"keywords\": [\"interest rate risk\", \"mutual fund\"]}",
+      {
+        "topic": "interest_rate_risk_management",
+        "intent": "norm_lookup",
+        "entities": [
+          "interest rate risk",
+          "mutual fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "interest_rate_risk_management",
+        "date_constraint": "latest",
+        "keywords": [
+          "interest rate risk",
+          "mutual fund"
+        ]
+      }
+    ],
+    [
+      "how does managing interest rate risk in a mutual fund portfolio happen",
+      "{\"topic\": \"interest_rate_risk\", \"intent\": \"norm_lookup\", \"entities\": [\"interest rate risk\", \"mutual fund\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"interest rate risk\", \"mutual fund\"]}",
+      {
+        "topic": "interest_rate_risk",
+        "intent": "norm_lookup",
+        "entities": [
+          "interest rate risk",
+          "mutual fund"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "interest rate risk",
+          "mutual fund"
+        ]
+      }
+    ],
+    [
+      "What is the definition of Value at Risk as disclosed for a mutual fund scheme as per SEBI regulations?",
+      "{\"topic\": \"value_at_risk\", \"intent\": \"definition_lookup\", \"entities\": [\"Value at Risk\", \"SEBI\"], \"authority\": \"SEBI\", \"document_category\": \"regulatory_definitions\", \"date_constraint\": \"latest\", \"keywords\": [\"Value at Risk\", \"SEBI\"]}",
+      {
+        "topic": "value_at_risk",
+        "intent": "definition_lookup",
+        "entities": [
+          "Value at Risk",
+          "SEBI"
+        ],
+        "authority": "SEBI",
+        "document_category": "regulatory_definitions",
+        "date_constraint": "latest",
+        "keywords": [
+          "Value at Risk",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what does Value at Risk as disclosed for a mutual fund scheme mean",
+      "{\"topic\": \"value_at_risk_disclosed\", \"intent\": \"definition_lookup\", \"entities\": [\"Value at Risk (VaR)\"], \"authority\": \"SEBI\", \"document_category\": \"mutual_fund_disclosures\", \"date_constraint\": \"latest\", \"keywords\": [\"Value at Risk (VaR)\"]}",
+      {
+        "topic": "value_at_risk_disclosed",
+        "intent": "definition_lookup",
+        "entities": [
+          "Value at Risk (VaR)"
+        ],
+        "authority": "SEBI",
+        "document_category": "mutual_fund_disclosures",
+        "date_constraint": "latest",
+        "keywords": [
+          "Value at Risk (VaR)"
+        ]
+      }
+    ],
+    [
+      "How does SEBI define Value at Risk as disclosed for a mutual fund scheme under the applicable circular?",
+      "{\"topic\": \"value_at_risk\", \"intent\": \"definition_lookup\", \"entities\": [\"Value at Risk\", \"circular\"], \"authority\": \"SEBI\", \"document_category\": \"circular_definition\", \"date_constraint\": \"latest\", \"keywords\": [\"Value at Risk\", \"circular\"]}",
+      {
+        "topic": "value_at_risk",
+        "intent": "definition_lookup",
+        "entities": [
+          "Value at Risk",
+          "circular"
+        ],
+        "authority": "SEBI",
+        "document_category": "circular_definition",
+        "date_constraint": "latest",
+        "keywords": [
+          "Value at Risk",
+          "circular"
+        ]
+      }
+    ],
+    [
+      "what is Value at Risk as disclosed for a mutual fund scheme",
+      "{\"topic\": \"value_at_risk\", \"intent\": \"definition_lookup\", \"entities\": [\"Value at Risk\", \"Risk\"], \"authority\": \"SEBI\", \"document_category\": \"risk_management\", \"date_constraint\": \"latest\", \"keywords\": [\"Value at Risk\", \"Risk\"]}",
+      {
+        "topic": "value_at_risk",
+        "intent": "definition_lookup",
+        "entities": [
+          "Value at Risk",
+          "Risk"
+        ],
+        "authority": "SEBI",
+        "document_category": "risk_management",
+        "date_constraint": "latest",
+        "keywords": [
+          "Value at Risk",
+          "Risk"
+        ]
+      }
+    ],
+    [
+      "What are the applicable SEBI norms regarding exit load applicable on hybrid fund schemes?",
+      "{\"topic\": \"exit_load_norms\", \"intent\": \"norm_lookup\", \"entities\": [\"exit load\", \"hybrid fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_fund_norms\", \"date_constraint\": \"latest\", \"keywords\": [\"exit load\", \"hybrid fund scheme\"]}",
+      {
+        "topic": "exit_load_norms",
+        "intent": "norm_lookup",
+        "entities": [
+          "exit load",
+          "hybrid fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_fund_norms",
+        "date_constraint": "latest",
+        "keywords": [
+          "exit load",
+          "hybrid fund scheme"
+        ]
+      }
+    ],
+    [
+      "whats the rule about exit load applicable on hybrid fund schemes",
+      "{\"topic\": \"exit_load_rule\", \"intent\": \"norm_lookup\", \"entities\": [\"exit load\", \"hybrid fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_fund_schemes\", \"date_constraint\": \"latest\", \"keywords\": [\"exit load\", \"hybrid fund scheme\"]}",
+      {
+        "topic": "exit_load_rule",
+        "intent": "norm_lookup",
+        "entities": [
+          "exit load",
+          "hybrid fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_fund_schemes",
+        "date_constraint": "latest",
+        "keywords": [
+          "exit load",
+          "hybrid fund scheme"
+        ]
+      }
+    ],
+    [
+      "Under the SEBI Master Circular, what provisions govern exit load applicable on hybrid fund schemes?",
+      "{\"topic\": \"exit_load_regulations\", \"intent\": \"norm_lookup\", \"entities\": [\"exit load\", \"hybrid fund scheme\"], \"authority\": \"SEBI\", \"document_category\": \"master_circular\", \"date_constraint\": \"latest\", \"keywords\": [\"exit load\", \"hybrid fund scheme\"]}",
+      {
+        "topic": "exit_load_regulations",
+        "intent": "norm_lookup",
+        "entities": [
+          "exit load",
+          "hybrid fund scheme"
+        ],
+        "authority": "SEBI",
+        "document_category": "master_circular",
+        "date_constraint": "latest",
+        "keywords": [
+          "exit load",
+          "hybrid fund scheme"
+        ]
+      }
+    ],
+    [
+      "whats allowed for exit load applicable on hybrid fund schemes",
+      "{\"topic\": \"exit_load_hybrid_funds\", \"intent\": \"norm_lookup\", \"entities\": [\"exit load\", \"hybrid fund schemes\"], \"authority\": \"SEBI\", \"document_category\": \"hybrid_funds\", \"date_constraint\": \"latest\", \"keywords\": [\"exit load\", \"hybrid fund schemes\"]}",
+      {
+        "topic": "exit_load_hybrid_funds",
+        "intent": "norm_lookup",
+        "entities": [
+          "exit load",
+          "hybrid fund schemes"
+        ],
+        "authority": "SEBI",
+        "document_category": "hybrid_funds",
+        "date_constraint": "latest",
+        "keywords": [
+          "exit load",
+          "hybrid fund schemes"
+        ]
+      }
+    ],
+    [
+      "Will the stock market crash next month?",
+      "{\"topic\": \"stock_market_crash\", \"intent\": \"norm_lookup\", \"entities\": [\"stock market\"], \"authority\": \"SEBI\", \"document_category\": \"stock_market_crash\", \"date_constraint\": \"latest\", \"keywords\": [\"stock market\", \"crash\"]}",
+      {
+        "topic": "stock_market_crash",
+        "intent": "norm_lookup",
+        "entities": [
+          "stock market"
+        ],
+        "authority": "SEBI",
+        "document_category": "stock_market_crash",
+        "date_constraint": "latest",
+        "keywords": [
+          "stock market",
+          "crash"
+        ]
+      }
+    ],
+    [
+      "will the stock market crash next month?",
+      "{\"topic\": \"stock_market_crash\", \"intent\": \"norm_lookup\", \"entities\": [\"stock market\"], \"authority\": \"SEBI\", \"document_category\": \"stock_market_crash\", \"date_constraint\": \"next\", \"keywords\": [\"stock market\", \"crash\"]}",
+      {
+        "topic": "stock_market_crash",
+        "intent": "norm_lookup",
+        "entities": [
+          "stock market"
+        ],
+        "authority": "SEBI",
+        "document_category": "stock_market_crash",
+        "date_constraint": "next",
+        "keywords": [
+          "stock market",
+          "crash"
+        ]
+      }
+    ],
+    [
+      "Which bank gives the best fixed deposit interest rate?",
+      "{\"topic\": \"fixed_deposit_interest_rate\", \"intent\": \"definition_lookup\", \"entities\": [\"Bank\"], \"authority\": \"SEBI\", \"document_category\": \"bank_investment_products\", \"date_constraint\": \"latest\", \"keywords\": [\"fixed deposit\", \"interest rate\", \"best\"]}",
+      {
+        "topic": "fixed_deposit_interest_rate",
+        "intent": "definition_lookup",
+        "entities": [
+          "Bank"
+        ],
+        "authority": "SEBI",
+        "document_category": "bank_investment_products",
+        "date_constraint": "latest",
+        "keywords": [
+          "fixed deposit",
+          "interest rate",
+          "best"
+        ]
+      }
+    ],
+    [
+      "which bank gives the best fixed deposit interest rate?",
+      "{\"topic\": \"bank_interest_rate\", \"intent\": \"definition_lookup\", \"entities\": [\"bank\", \"fixed deposit\"], \"authority\": \"SEBI\", \"document_category\": \"bank_interest_rate\", \"date_constraint\": \"latest\", \"keywords\": [\"bank\", \"fixed deposit\", \"interest rate\"]}",
+      {
+        "topic": "bank_interest_rate",
+        "intent": "definition_lookup",
+        "entities": [
+          "bank",
+          "fixed deposit"
+        ],
+        "authority": "SEBI",
+        "document_category": "bank_interest_rate",
+        "date_constraint": "latest",
+        "keywords": [
+          "bank",
+          "fixed deposit",
+          "interest rate"
+        ]
+      }
+    ],
+    [
+      "How does this work?",
+      "{\"topic\": \"regulatory_lookup\", \"intent\": \"norm_lookup\", \"entities\": [\"regulatory_lookup\", \"regulatory_term\"], \"authority\": \"SEBI\", \"document_category\": \"regulatory_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"regulatory_term\", \"regulatory_lookup\"]}",
+      {
+        "topic": "regulatory_lookup",
+        "intent": "norm_lookup",
+        "entities": [
+          "regulatory_lookup",
+          "regulatory_term"
+        ],
+        "authority": "SEBI",
+        "document_category": "regulatory_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "regulatory_term",
+          "regulatory_lookup"
+        ]
+      }
+    ],
+    [
+      "how does this work?",
+      "{\"topic\": \"regulatory_lookup\", \"intent\": \"norm_lookup\", \"entities\": [\"regulatory_lookup\", \"regulatory_term\"], \"authority\": \"SEBI\", \"document_category\": \"regulatory_rules\", \"date_constraint\": \"latest\", \"keywords\": [\"regulatory_term\", \"regulatory_lookup\"]}",
+      {
+        "topic": "regulatory_lookup",
+        "intent": "norm_lookup",
+        "entities": [
+          "regulatory_lookup",
+          "regulatory_term"
+        ],
+        "authority": "SEBI",
+        "document_category": "regulatory_rules",
+        "date_constraint": "latest",
+        "keywords": [
+          "regulatory_term",
+          "regulatory_lookup"
+        ]
+      }
+    ],
+    [
+      "What should I know before investing?",
+      "{\"topic\": \"investment_preparation\", \"intent\": \"norm_lookup\", \"entities\": [\"investment\", \"preparation\"], \"authority\": \"SEBI\", \"document_category\": \"investment_preparation\", \"date_constraint\": \"latest\", \"keywords\": [\"investment\", \"preparation\", \"SEBI\"]}",
+      {
+        "topic": "investment_preparation",
+        "intent": "norm_lookup",
+        "entities": [
+          "investment",
+          "preparation"
+        ],
+        "authority": "SEBI",
+        "document_category": "investment_preparation",
+        "date_constraint": "latest",
+        "keywords": [
+          "investment",
+          "preparation",
+          "SEBI"
+        ]
+      }
+    ],
+    [
+      "what should i know before investing?",
+      "{\"topic\": \"investment_precaution\", \"intent\": \"norm_lookup\", \"entities\": [\"investment\", \"precaution\"], \"authority\": \"SEBI\", \"document_category\": \"investment_precaution\", \"date_constraint\": \"latest\", \"keywords\": [\"investment\", \"precaution\", \"SEBI\"]}",
+      {
+        "topic": "investment_precaution",
+        "intent": "norm_lookup",
+        "entities": [
+          "investment",
+          "precaution"
+        ],
+        "authority": "SEBI",
+        "document_category": "investment_precaution",
+        "date_constraint": "latest",
+        "keywords": [
+          "investment",
+          "precaution",
+          "SEBI"
+        ]
+      }
+    ]
+  ]
+}

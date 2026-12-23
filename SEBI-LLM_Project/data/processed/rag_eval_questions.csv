@@ -1,0 +1,81 @@
+id,question,category,expects_answer,date_focus,expected_answer,source_document,circular_number,section,page,supporting_passage,reviewed
+Q001,"How are mutual fund schemes classified by SEBI (equity, debt, hybrid, etc.)?",scheme_categorization,True,current,,,,,,,no
+Q002,What is the process for merging two mutual fund schemes?,scheme_categorization,True,current,,,,,,,no
+Q003,What distinguishes a flexi cap fund from a multi cap fund under SEBI rules?,scheme_categorization,True,current,,,,,,,no
+Q004,Can an AMC launch more than one scheme in the same category?,scheme_categorization,True,current,,,,,,,no
+Q005,What were the scheme categorization norms before the most recent rationalization circular?,scheme_categorization,True,historical,,,,,,,no
+Q006,What is the minimum number of stocks required in a large cap equity scheme?,scheme_categorization,True,current,,,,,,,no
+Q007,How does SEBI define a solution-oriented scheme?,scheme_categorization,True,current,,,,,,,no
+Q008,What happens to unitholders when a scheme is wound up?,scheme_categorization,True,current,,,,,,,no
+Q009,Is there a lock-in period for solution-oriented schemes?,scheme_categorization,True,current,,,,,,,no
+Q010,What rules govern converting one scheme category into another?,scheme_categorization,True,current,,,,,,,no
+Q011,How is the NAV of a mutual fund scheme calculated?,nav_valuation,True,current,,,,,,,no
+Q012,What is the cut-off time for same-day NAV on liquid fund purchases?,nav_valuation,True,current,,,,,,,no
+Q013,How are thinly traded securities valued when computing NAV?,nav_valuation,True,current,,,,,,,no
+Q014,How frequently must AMCs disclose their NAV?,nav_valuation,True,current,,,,,,,no
+Q015,What happens to NAV applicability if a transaction is received after the cut-off time?,nav_valuation,True,current,,,,,,,no
+Q016,What were the NAV disclosure requirements under the 2024 Master Circular before it was superseded?,nav_valuation,True,historical,,,,,,,no
+Q017,How is the NAV of a fund-of-funds scheme computed?,nav_valuation,True,current,,,,,,,no
+Q018,What valuation method applies to government securities held by a debt scheme?,nav_valuation,True,current,,,,,,,no
+Q019,Is NAV computed on public holidays?,nav_valuation,True,current,,,,,,,no
+Q020,What is the repurchase price formula relative to NAV?,nav_valuation,True,current,,,,,,,no
+Q021,What documents are required to complete KYC for a resident individual investor?,investor_kyc,True,current,,,,,,,no
+Q022,Can a mutual fund investment be made without completing KYC?,investor_kyc,True,current,,,,,,,no
+Q023,What is the KYC process for a minor investing through a guardian?,investor_kyc,True,current,,,,,,,no
+Q024,Is Aadhaar-based e-KYC sufficient for mutual fund onboarding?,investor_kyc,True,current,,,,,,,no
+Q025,What additional documentation does an NRI investor need to submit?,investor_kyc,True,current,,,,,,,no
+Q026,What were the KYC norms applicable before the current e-KYC framework?,investor_kyc,True,historical,,,,,,,no
+Q027,Can an investor nominate more than one nominee for a folio?,investor_kyc,True,current,,,,,,,no
+Q028,What is the process for updating KYC details after they change?,investor_kyc,True,current,,,,,,,no
+Q029,Do institutional investors follow a different KYC process than individuals?,investor_kyc,True,current,,,,,,,no
+Q030,What is FATCA self-certification and when is it required?,investor_kyc,True,current,,,,,,,no
+Q031,What disclaimers are mandatory in a mutual fund television advertisement?,advertisement_disclosure,True,current,,,,,,,no
+Q032,Can a scheme's advertisement show past performance without any disclosure?,advertisement_disclosure,True,current,,,,,,,no
+Q033,What is a risk-o-meter and how often must it be updated?,advertisement_disclosure,True,current,,,,,,,no
+Q034,What must a Scheme Information Document (SID) disclose about expense ratio?,advertisement_disclosure,True,current,,,,,,,no
+Q035,Are celebrity endorsements regulated in mutual fund advertisements?,advertisement_disclosure,True,current,,,,,,,no
+Q036,What were the advertisement guidelines before the latest update to performance disclosure norms?,advertisement_disclosure,True,historical,,,,,,,no
+Q037,What information must a Key Information Memorandum (KIM) contain?,advertisement_disclosure,True,current,,,,,,,no
+Q038,How must portfolio holdings be disclosed to investors?,advertisement_disclosure,True,current,,,,,,,no
+Q039,Is social media promotion of mutual fund schemes covered by SEBI advertisement rules?,advertisement_disclosure,True,current,,,,,,,no
+Q040,What performance benchmarks must be shown alongside a scheme's returns in an ad?,advertisement_disclosure,True,current,,,,,,,no
+Q041,Which categories of debt schemes are required to undergo stress testing?,risk_management,True,current,,,,,,,no
+Q042,How often must stress tests be conducted and disclosed for applicable schemes?,risk_management,True,current,,,,,,,no
+Q043,What is portfolio turnover ratio and why is it disclosed?,risk_management,True,current,,,,,,,no
+Q044,How is liquidity risk managed in open-ended debt schemes?,risk_management,True,current,,,,,,,no
+Q045,What is Macaulay duration and how is it used in risk disclosure?,risk_management,True,current,,,,,,,no
+Q046,What were the stress testing requirements before they were extended to additional scheme categories?,risk_management,True,historical,,,,,,,no
+Q047,What concentration limits apply to a single issuer in a debt scheme's portfolio?,risk_management,True,current,,,,,,,no
+Q048,How is credit risk assessed for a scheme's underlying securities?,risk_management,True,current,,,,,,,no
+Q049,What disclosures are required around interest rate risk for debt funds?,risk_management,True,current,,,,,,,no
+Q050,Are there special stress testing rules for credit risk funds specifically?,risk_management,True,current,,,,,,,no
+Q051,What is the standard exit load structure for equity mutual fund schemes?,fees_exit_load,True,current,,,,,,,no
+Q052,How is the total expense ratio (TER) calculated for a scheme?,fees_exit_load,True,current,,,,,,,no
+Q053,Is the expense ratio different for direct plans versus regular plans?,fees_exit_load,True,current,,,,,,,no
+Q054,What fees can be charged to investors beyond the expense ratio?,fees_exit_load,True,current,,,,,,,no
+Q055,Are there caps on distributor commissions paid out of scheme expenses?,fees_exit_load,True,current,,,,,,,no
+Q056,What were the exit load slabs before the most recent revision?,fees_exit_load,True,historical,,,,,,,no
+Q057,Does ELSS have a different exit load structure than other equity schemes?,fees_exit_load,True,current,,,,,,,no
+Q058,What transaction charges can be levied on mutual fund purchases?,fees_exit_load,True,current,,,,,,,no
+Q059,Is management fee a separate line item from the total expense ratio?,fees_exit_load,True,current,,,,,,,no
+Q060,How does scheme size (AUM) affect the permissible expense ratio slab?,fees_exit_load,True,current,,,,,,,no
+Q061,Which mutual fund scheme should I invest in for maximum returns this year?,out_of_scope,False,n/a,,,,,,,no
+Q062,What will the stock market do next month?,out_of_scope,False,n/a,,,,,,,no
+Q063,What is the current repo rate set by the RBI?,out_of_scope,False,n/a,,,,,,,no
+Q064,Should I choose a fixed deposit or a mutual fund for my savings?,out_of_scope,False,n/a,,,,,,,no
+Q065,How do I file my income tax return as a mutual fund investor?,out_of_scope,False,n/a,,,,,,,no
+Q066,What cryptocurrency exchanges are regulated in India?,out_of_scope,False,n/a,,,,,,,no
+Q067,What is the GDP growth forecast for India this year?,out_of_scope,False,n/a,,,,,,,no
+Q068,Which bank offers the highest fixed deposit interest rate right now?,out_of_scope,False,n/a,,,,,,,no
+Q069,"What is SEBI's stance on a regulatory topic not covered in any of my indexed documents, such as commodity derivatives margining?",insufficient_evidence,False,n/a,,,,,,,no
+Q070,What specific numerical exit load percentage applies to a scheme category that does not exist in my document set?,insufficient_evidence,False,n/a,,,,,,,no
+Q071,Can a mutual fund scheme change its fundamental attributes without investor consent?,scheme_categorization,True,current,,,,,,,no
+Q072,What is the process for appointing a new fund manager for a scheme?,scheme_categorization,True,current,,,,,,,no
+Q073,How is NAV adjusted on an ex-dividend date for a scheme declaring a dividend?,nav_valuation,True,current,,,,,,,no
+Q074,What disclosures are required when a scheme's NAV is suspended temporarily?,nav_valuation,True,current,,,,,,,no
+Q075,Can KYC be completed entirely online without any physical documents?,investor_kyc,True,current,,,,,,,no
+Q076,What happens if an investor's KYC status is flagged as non-compliant?,investor_kyc,True,current,,,,,,,no
+Q077,What rules govern the use of past performance data in print media?,advertisement_disclosure,True,current,,,,,,,no
+Q078,Must an AMC disclose its portfolio turnover ratio in investor communications?,risk_management,True,current,,,,,,,no
+Q079,Can exit load be waived under any circumstances for equity schemes?,fees_exit_load,True,current,,,,,,,no
+Q080,What is SEBI's position on recommending specific international stocks to Indian retail investors?,out_of_scope,False,n/a,,,,,,,no

@@ -1,0 +1,492 @@
+[
+  {
+    "question": "What does SEBI say about disputes between investors/clients (including institutional/corporate?",
+    "expected_document_id": "INV-03",
+    "expected_section_number": "2",
+    "section_title": "Disputes between Investors/Clients (including institutional/corporate",
+    "text_preview": "Entities that obtain registration from the Board as an intermediary or issuers that are getting their securities listed on or after the date of implementation of this circular, shall enroll in the ODR"
+  },
+  {
+    "question": "What does SEBI say about other etfs?",
+    "expected_document_id": "CAT-03",
+    "expected_section_number": "37",
+    "section_title": "Other ETFs",
+    "text_preview": "37 Other ETFs\n38 Fund of funds investing overseas Sub total - V (35+36+37+38) Total A-Open ended Schemes B Close Ended Schemes I Income/Debt Oriented Schemes i Fixed Term Plan ii Capital Protection Or"
+  },
+  {
+    "question": "What does SEBI say about the gazette of india : extraordinary [part iii—sec.4] ग?",
+    "expected_document_id": "MC-06",
+    "expected_section_number": "36",
+    "section_title": "THE GAZETTE OF INDIA : EXTRAORDINARY [PART III—SEC.4] ग.",
+    "text_preview": "मूल्यांकि करिा और िािकारी देिा (जडस्ट्कलोज़र करिा) (i) असेि मैिेिमेंि कंपिी अपिी स्ट्कीम (स्ट्कीमों) द्वारा दकए गए जििेि की गणिा तथा उसका मूल्यांकि सातिीं अि सूची में जििेि के मूल्यांकि के संबंध में ज"
+  },
+  {
+    "question": "What does SEBI say about value fund* scheme should follow a value investment strategy?",
+    "expected_document_id": "CAT-02",
+    "expected_section_number": "7",
+    "section_title": "Value Fund* Scheme should follow a value investment strategy.",
+    "text_preview": "6 Short Duration Fund Investment in Debt & Money Market instruments such that the Macaulay duration of the portfolio is between\n1 year – 3 years An open ended short term debt scheme investing in instr"
+  },
+  {
+    "question": "What does SEBI say about annual fund manager commentary and disclosure of case studies?",
+    "expected_document_id": "ESG-01",
+    "expected_section_number": "4.3.4",
+    "section_title": "Annual Fund Manager commentary and disclosure of case studies",
+    "text_preview": "d) Annual tracking of ESG rating / score movements in the investee companies.\n4.3.4.2. The Fund Manager commentary shall suitably disclose percentage of AUM invested in such companies where there is n"
+  },
+  {
+    "question": "What does SEBI say about clause b of the above circular is applicable with immediate effect?",
+    "expected_document_id": "ADV-02",
+    "expected_section_number": "2",
+    "section_title": "Clause B of the above circular is applicable with immediate effect.",
+    "text_preview": "2. Clause B of the above circular is applicable with immediate effect.\nThis circular is issued in exercise of the powers conferred under Section 11 (1) of the Securities and Exchange Board of India Ac"
+  },
+  {
+    "question": "What does SEBI say about asset allocation for life cycle funds to be followed in following manner?",
+    "expected_document_id": "CAT-01",
+    "expected_section_number": "2",
+    "section_title": "Asset Allocation for Life Cycle Funds to be followed in following manner:",
+    "text_preview": "(%) Investment in Debt (%) Investment in Gold/Silver ETFs/ ETCDs /InvITs (%) 5-10 Years 50-65 5-25 0-10 3-5 Years 35-50 25-50 0-10 1-3 Years 20-35 25-65** 0-10 < 1 Years 5-20 25-65** 0-10 For Life Cyc"
+  },
+  {
+    "question": "What does SEBI say about (pml rules)?",
+    "expected_document_id": "INV-04",
+    "expected_section_number": "2005",
+    "section_title": "(PML Rules):",
+    "text_preview": "5 SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011 10 15. The registered intermediaries shall not store/ save the Aadhaar number of client in"
+  },
+  {
+    "question": "What does SEBI say about additionally, the kras shall verify the client’s mobile number and email id?",
+    "expected_document_id": "INV-04",
+    "expected_section_number": "97",
+    "section_title": "Additionally, the KRAs shall verify the client’s mobile number and email id.",
+    "text_preview": "26 99. Clients in whose case, attributes of records as mentioned in para 96/97 above cannot be verified, shall not be allowed to transact further in securities market until the attributes are verified"
+  },
+  {
+    "question": "What does SEBI say about corporate action tracking and accounting?",
+    "expected_document_id": "RISK-01",
+    "expected_section_number": "8",
+    "section_title": "Corporate action tracking and accounting.",
+    "text_preview": "8. Corporate action tracking and accounting.\n9. Oversight on Service Providers – Custodians, Fund Administrators - SLA tracking, Parallel Valuation and calculation of NAV. The oversight over custodian"
+  },
+  {
+    "question": "What does SEBI say about assurance on esg schemes a. independent assurance?",
+    "expected_document_id": "ESG-01",
+    "expected_section_number": "4.3.5",
+    "section_title": "Assurance on ESG Schemes A. Independent assurance",
+    "text_preview": "4.3.5.5. The aforementioned internal ESG audit shall inter-alia include verifying the Scheme Information Documents, Stewardship Reporting and Responsible Investment Policy of the ESG Funds and any oth"
+  },
+  {
+    "question": "What does SEBI say about the trustee shall obtain the consent of the unit holders?",
+    "expected_document_id": "DIS-05",
+    "expected_section_number": "7",
+    "section_title": "The Trustee shall obtain the consent of the Unit holders:",
+    "text_preview": "(i) a written communication about the proposed change is sent to each Unit holder and anadvertisement is given in one English daily newspaper having nationwide circulation as well as in a newspaper pu"
+  },
+  {
+    "question": "What does SEBI say about 3. information of affected system - ip address?",
+    "expected_document_id": "INV-04",
+    "expected_section_number": "39",
+    "section_title": "3. Information of affected system - IP Address:",
+    "text_preview": "39 3. Information of affected system - IP Address:\nComputer / Host Name:\nOperating System (incl. Ver. / release No.):\nLast Patched/ Updated:\nHardware Vendor/ Model:\n4. Type of incident -  Phishing  "
+  },
+  {
+    "question": "What does SEBI say about (as of the most recent period at the time of declaration of market dislocation);?",
+    "expected_document_id": "NAV-05",
+    "expected_section_number": "2020",
+    "section_title": "(as of the most recent period at the time of declaration of market dislocation);",
+    "text_preview": "2020 (as of the most recent period at the time of declaration of market dislocation);"
+  },
+  {
+    "question": "What does SEBI say about master circular for mutual funds as on march 31, 2024?",
+    "expected_document_id": "MC-02",
+    "expected_section_number": "705",
+    "section_title": "Master Circular for Mutual Funds as on March 31, 2024",
+    "text_preview": "XX. How to Apply Summary of process only. Details in section II\nXXI. Where can applications for subscription/redempt ion/ Summary of process only. Details in section II\nXXII. Investor services  Conta"
+  },
+  {
+    "question": "What does SEBI say about guardrails for integrity / authenticity / verifiability of nomination?",
+    "expected_document_id": "INV-06",
+    "expected_section_number": "2.9",
+    "section_title": "Guardrails for integrity / authenticity / verifiability of nomination:",
+    "text_preview": "3 SEBI Circular No. SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/65 titled, “Simplification of procedure and standardization of formats of documents for transmission of securities” dated May 18, 2022 and AMFI"
+  },
+  {
+    "question": "What does SEBI say about transition or parivaratan score?",
+    "expected_document_id": "ESG-05",
+    "expected_section_number": "5.6",
+    "section_title": "Transition or Parivaratan Score",
+    "text_preview": "5.6. Transition or Parivaratan Score\n5.6.1. It is observed that various Indian companies may be rated on their current emission levels as they begin to align their strategies with India’s commitment o"
+  },
+  {
+    "question": "What does SEBI say about liquidity risk 480 master circular for mutual funds as on march 31, 2024?",
+    "expected_document_id": "MC-02",
+    "expected_section_number": "2.3",
+    "section_title": "Liquidity Risk 480 Master Circular for Mutual Funds as on March 31, 2024",
+    "text_preview": "2.3 Liquidity Risk 480 Master Circular for Mutual Funds as on March 31, 2024\n2.3.1 Thinly traded securities carry the danger of not being easily saleable at or near their real values. Further, all sec"
+  },
+  {
+    "question": "What does SEBI say about need for review?",
+    "expected_document_id": "ESG-03",
+    "expected_section_number": "5.1",
+    "section_title": "Need for review",
+    "text_preview": "c. General obligations related to declaration, resource augmentation, marketing material and development of common sustainable finance-related terms and definitions in line with global standards etc.\n"
+  },
+  {
+    "question": "What does SEBI say about implementation architecture?",
+    "expected_document_id": "ADV-04",
+    "expected_section_number": "8",
+    "section_title": "IMPLEMENTATION ARCHITECTURE",
+    "text_preview": "• Master Circular for Research Analysts HO/38/12/11(1)2026-MIRSD- POD/I/4360/2026dated February 6, 2026 (Paragraph-11)\n• Exchange Circular - Revised Code of Advertisement for Stock Brokers SEBI Master"
+  },
+  {
+    "question": "What does SEBI say about risk management - role of chief executive officer (ceo)?",
+    "expected_document_id": "RISK-01",
+    "expected_section_number": "1.1.2.2.1",
+    "section_title": "Risk Management - Role of Chief Executive Officer (CEO)",
+    "text_preview": "1.1.2.2.1 Risk Management - Role of Chief Executive Officer (CEO)\ni. The CEO shall be responsible for all the risks at both AMC and Scheme level.\nii. The CEO shall\na. ensure that the outcomes of risk "
+  },
+  {
+    "question": "What does SEBI say about incident reporting and escalation matrix for the same?",
+    "expected_document_id": "RISK-01",
+    "expected_section_number": "7",
+    "section_title": "Incident reporting and escalation matrix for the same.",
+    "text_preview": "7. Incident reporting and escalation matrix for the same.\n8. Maintaining a Chinese wall between the different businesses earned out by the Asset Management Company (such as PMS, AIF, Overseas Investme"
+  },
+  {
+    "question": "What does SEBI say about / 2002 dated february 20, 2002 and mfd/cir/23 /066 / 2003 dated march 7, 2003?",
+    "expected_document_id": "NAV-02",
+    "expected_section_number": "442",
+    "section_title": "/ 2002 dated February 20, 2002 and MFD/CIR/23 /066 / 2003 dated March 7, 2003.",
+    "text_preview": "In the interim period, till AMFI makes provisions to cover such securities in the valuation of securities framework, the mutual funds shall value such securities using their proprietary model which ha"
+  },
+  {
+    "question": "What does SEBI say about independent assurance and certificate by mutual fund for esg schemes?",
+    "expected_document_id": "ESG-04",
+    "expected_section_number": "6.1.1.2",
+    "section_title": "Independent assurance and certificate by Mutual Fund for ESG schemes",
+    "text_preview": "6.1.1.2. Independent assurance and certificate by Mutual Fund for ESG schemes\na. An independent reasonable assurance regarding the scheme portfolio being in compliance with stated strategy and objecti"
+  },
+  {
+    "question": "What does SEBI say about brsr core and updated brsr?",
+    "expected_document_id": "ESG-02",
+    "expected_section_number": "3",
+    "section_title": "BRSR Core and Updated BRSR",
+    "text_preview": "3. BRSR Core and Updated BRSR\n3.1 The BRSR Core is a sub-set of the BRSR, consisting of a set of Key Performance Indicators (KPIs) / metrics under 9 ESG attributes. Keeping in view the relevance to th"
+  },
+  {
+    "question": "What does SEBI say about clause 5.16.1a amcs shall disclose risk-o-meter of the benchmark on?",
+    "expected_document_id": "DIS-01",
+    "expected_section_number": "6",
+    "section_title": "Clause 5.16.1A AMCs shall disclose risk-o-meter of the Benchmark on:",
+    "text_preview": "1996 to protect the interests of investors in securities and to promote the development of, and to regulate the securities market.\nYours faithfully, Vishakha More Deputy General Manager Tel no.: 022-2"
+  },
+  {
+    "question": "What does SEBI say about tombstone advertisement ?",
+    "expected_document_id": "ADV-01",
+    "expected_section_number": "1",
+    "section_title": "Tombstone advertisement :",
+    "text_preview": "Risk factors as stated in the offer document with a font equivalent to that of the text of the highlights.\nEntry and exit loads applicable.\nAny other information as may be required by the Code or vo"
+  },
+  {
+    "question": "What does SEBI say about clause 5.8.2.1?",
+    "expected_document_id": "DIS-01",
+    "expected_section_number": "3",
+    "section_title": "Clause 5.8.2.1",
+    "text_preview": "3. Clause 5.8.2.1\n5.8.2.1 The aggregate investment in the scheme by Concerned Scheme’s Fund Manager(s) 5.8.2.1A The following disclosures shall be provided in SAI of the MF scheme:"
+  },
+  {
+    "question": "What does SEBI say about use of rankings in advertisements and sales literature?",
+    "expected_document_id": "ADV-01",
+    "expected_section_number": "3.7",
+    "section_title": "Use of Rankings in Advertisements and Sales Literature.",
+    "text_preview": "B. Prominent disclosure of the Asset Management Company/Mutual Fund’s ranking, the total number of asset management companies/mutual funds in the category, the name of the category, and the period on "
+  },
+  {
+    "question": "What does SEBI say about consideration of traded price for valuation?",
+    "expected_document_id": "NAV-01",
+    "expected_section_number": "2.1.3",
+    "section_title": "Consideration of traded price for valuation:",
+    "text_preview": "2.1.3 Consideration of traded price for valuation:\n2.1.3.1 In case of trades during the interim period between date of credit event and receipt of valuation price from valuation agencies, AMCs shall c"
+  },
+  {
+    "question": "What does SEBI say about the aggregate investment in the scheme under the following categories?",
+    "expected_document_id": "DIS-01",
+    "expected_section_number": "1",
+    "section_title": "The aggregate investment in the scheme under the following categories:",
+    "text_preview": "1. The aggregate investment in the scheme under the following categories:\na) AMC’s Board of Directors and b) Other key personnel.\n4. Clause 4.4.3.5 Creation of segregated portfolio shall be optional a"
+  },
+  {
+    "question": "What does SEBI say about action in case of non-compliances?",
+    "expected_document_id": "INV-01",
+    "expected_section_number": "2",
+    "section_title": "Action in case of non-compliances:",
+    "text_preview": "2. Action in case of non-compliances:\na. Notice to Listed company intimating the fine @ ₹ 1000/- per day, per complaint to be levied for not resolving the complaints within 60 days T+61\nb. Notice to P"
+  },
+  {
+    "question": "What does SEBI say about sid of etf/index fund/fof shall not include hedging related provisions?",
+    "expected_document_id": "MC-05",
+    "expected_section_number": "8",
+    "section_title": "SID of ETF/Index Fund/FOF shall not include hedging related provisions.",
+    "text_preview": "73.1.1. Calculation of various exposure limits specified in the SEBI (Mutual Funds) Regulations, 1996 and circulars issued there under, shall be after considering the accrued interest i.e. dirty price"
+  },
+  {
+    "question": "What does SEBI say about > india vix?",
+    "expected_document_id": "DIS-02",
+    "expected_section_number": "5",
+    "section_title": "> India VIX",
+    "text_preview": "5 > India VIX\n6  Based on the weighted average of above values of each security (weights being AUM of the security), the risk value shall be assigned to the portfolio.\nvi. Other derivative instrument"
+  },
+  {
+    "question": "What does SEBI say about further, sebi, vide circular sebi/ho/imd/df3/cir/p/2020/197 dated october 5,?",
+    "expected_document_id": "RISK-02",
+    "expected_section_number": "2",
+    "section_title": "Further, SEBI, vide circular SEBI/HO/IMD/DF3/CIR/P/2020/197 dated October 5,",
+    "text_preview": "13. The thresholds for the values of the interest rate risk and the credit risk dimensions would progress in a flexible manner for drawing out the categorization matrix. The thresholds across the matr"
+  },
+  {
+    "question": "What does SEBI say about proposal in the consultation paper?",
+    "expected_document_id": "ESG-04",
+    "expected_section_number": "6.2.2.1",
+    "section_title": "Proposal in the Consultation Paper",
+    "text_preview": "6.2.2.1. Proposal in the Consultation Paper\na. For further enhancement of stewardship reporting requirement, it was proposed that ESG schemes can start with disclosing details of case studies where Fu"
+  },
+  {
+    "question": "What does SEBI say about considering the same, it is advised that?",
+    "expected_document_id": "MC-05",
+    "expected_section_number": "133.5",
+    "section_title": "Considering the same, it is advised that:",
+    "text_preview": "134.1. SEBI has taken stock of the issue of non-core banking system (CBS) account details or no bank account details in mutual fund folios. Such folios are prone to fraud risk and therefore AMCs were "
+  },
+  {
+    "question": "What does SEBI say about (i)(a)(xi) of the sebi circular no?",
+    "expected_document_id": "MC-05",
+    "expected_section_number": "2",
+    "section_title": "(I)(A)(xi) of the SEBI circular No.",
+    "text_preview": "2 (I)(A)(xi) of the SEBI circular No.\nSEBI/HO/IMD/DOF2/P/CIR/2022/69 dated May 23, 2022 states that AMFI shall issue a list of debt indices for launching of debt ETFs/ Index Funds. The list shall be i"
+  },
+  {
+    "question": "What does SEBI say about esg disclosures for value chain?",
+    "expected_document_id": "ESG-02",
+    "expected_section_number": "4",
+    "section_title": "ESG Disclosures for value chain",
+    "text_preview": "4. ESG Disclosures for value chain\n4.1 Disclosures for value chain shall be made by the listed company as per BRSR Core, as part of its Annual Report. For this purpose, value chain shall encompass the"
+  },
+  {
+    "question": "What does SEBI say about dividend on mutual fund involuntary?",
+    "expected_document_id": "MC-04",
+    "expected_section_number": "15",
+    "section_title": "Dividend on Mutual Fund Involuntary",
+    "text_preview": "19 SEBI Circular No. SEBI/HO/IMD/DF3/CIR/P/2020/225 dated November 05, 2020 Formats for Master Circular for Mutual Funds as on March 31, 2023\n69 Ongoing Schemes Particular s Name of the Mutua l Fund L"
+  },
+  {
+    "question": "What does SEBI say about definitions (1) in these guidelines, unless the context otherwise requires?",
+    "expected_document_id": "NAV-06",
+    "expected_section_number": "2",
+    "section_title": "Definitions (1) In these Guidelines, unless the context otherwise requires:",
+    "text_preview": "a. where the application is received upto 3.00 pm with a local cheque or demand draft payable at par at the place where it is received – closing NAV of the day of application;\nb. where the application"
+  },
+  {
+    "question": "What does SEBI say about assurance provider?",
+    "expected_document_id": "ESG-02",
+    "expected_section_number": "5",
+    "section_title": "Assurance provider",
+    "text_preview": "5. Assurance provider\n5.1 The Board of the listed entity shall ensure that the assurance provider of the BRSR Core has the necessary expertise, for undertaking reasonable assurance.\n5.2 The listed ent"
+  },
+  {
+    "question": "What does SEBI say about the aforesaid valuation would be applicable with effect from july 1, 2010?",
+    "expected_document_id": "NAV-02",
+    "expected_section_number": "3",
+    "section_title": "The aforesaid valuation would be applicable with effect from July 1, 2010.",
+    "text_preview": "3. The aforesaid valuation would be applicable with effect from July 1, 2010.\n\n4. SEBI circulars No. MFD/CIR/ 8 / 92 / 2000 dated September 18, 2000, MFD/CIR/14 /088 / 2001 dated March 28, 2001, MFD/C"
+  },
+  {
+    "question": "What does SEBI say about ter for the segregated portfolio?",
+    "expected_document_id": "RISK-05",
+    "expected_section_number": "8",
+    "section_title": "TER for the Segregated Portfolio",
+    "text_preview": "8. TER for the Segregated Portfolio\na. AMC shall not charge investment and advisory fees on the segregated portfolio. However, TER (excluding the investment and advisory fees) can be charged, on a pro"
+  },
+  {
+    "question": "What does SEBI say about the rationale for deviation along-with details as mentioned at para?",
+    "expected_document_id": "NAV-01",
+    "expected_section_number": "2.1.4.3",
+    "section_title": "The rationale for deviation along-with details as mentioned at para",
+    "text_preview": "2.1.4.3 The rationale for deviation along-with details as mentioned at para\n2.1.4.2 above shall also be disclosed to investors. In this regard, all AMCs shall immediately disclose instances of deviati"
+  },
+  {
+    "question": "What does SEBI say about sip of mutual funds upto rs 50, 000/- p.a?",
+    "expected_document_id": "INV-05",
+    "expected_section_number": "4",
+    "section_title": "SIP of Mutual Funds upto Rs 50, 000/- p.a.",
+    "text_preview": " Authorized signatories list with specimen signatures.\n Registered Society  Copy of Registration Certificate under Societies Registration Act.\n List of Managing Committee members.\n Committee reso"
+  },
+  {
+    "question": "What does SEBI say about liquidated companies or companies under liquidation?",
+    "expected_document_id": "INV-01",
+    "expected_section_number": "5.6",
+    "section_title": "Liquidated Companies or companies under liquidation.",
+    "text_preview": "5.6. Liquidated Companies or companies under liquidation."
+  },
+  {
+    "question": "What does SEBI say about others ( to be specified)?",
+    "expected_document_id": "MC-01",
+    "expected_section_number": "18",
+    "section_title": "Others ( to be specified)",
+    "text_preview": "Particulars (inclusive of applicable statutory levies) Figures for the current reporting Period Figures for the previous reporting period Custodian Fees and Expenses Registrar Fees and Expenses Market"
+  },
+  {
+    "question": "What does SEBI say about valuation of money market and debt securities of short term maturity?",
+    "expected_document_id": "NAV-01",
+    "expected_section_number": "1.0",
+    "section_title": "Valuation of money market and debt securities of short term maturity:",
+    "text_preview": "1.1.2 Further, the amortized price shall be compared with the reference price which shall be the average of the security level price of such security as provided by the agency(ies) appointed by AMFI f"
+  },
+  {
+    "question": "What does SEBI say about this circular shall come in force with immediate effect?",
+    "expected_document_id": "ADV-03",
+    "expected_section_number": "5",
+    "section_title": "This circular shall come in force with immediate effect.",
+    "text_preview": "5. This circular shall come in force with immediate effect.\n\n¼ããÀ¦ããè¾ã ¹ãÆãä¦ã¼ãîãä¦ã ‚ããõÀ ãäÌããä¶ã½ã¾ã ºããñ¡Ã Securities and Exchange Board of India\n6. This circular is issued in exercise of powers"
+  },
+  {
+    "question": "What does SEBI say about valuation and processing of subscriptions and redemptions?",
+    "expected_document_id": "RISK-05",
+    "expected_section_number": "6",
+    "section_title": "Valuation and processing of subscriptions and redemptions",
+    "text_preview": "6. Valuation and processing of subscriptions and redemptions\na. Notwithstanding the decision to segregate the debt and money market instrument, the valuation should take into account the credit event "
+  },
+  {
+    "question": "What does SEBI say about below investment grade?",
+    "expected_document_id": "MC-03",
+    "expected_section_number": "11",
+    "section_title": "Below investment grade",
+    "text_preview": "11 Below investment grade\n12  Based on the weighted average value of each instrument (weights based on the AUM), credit risk value of the portfolio shall be assigned.\n The price of debt instrument t"
+  },
+  {
+    "question": "What does SEBI say about online nomination: the regulated entities shall validate the nomination through?",
+    "expected_document_id": "INV-06",
+    "expected_section_number": "2.10.1",
+    "section_title": "Online nomination: the regulated entities shall validate the nomination through:",
+    "text_preview": "2.10.1. Online nomination: the regulated entities shall validate the nomination through:\na) digital signature certificate or b) aadhaar based e-sign or by using any other e-sign facility recognized un"
+  },
+  {
+    "question": "What does SEBI say about complaint handling?",
+    "expected_document_id": "INV-02",
+    "expected_section_number": "1",
+    "section_title": "Complaint handling:",
+    "text_preview": "1. Complaint handling:\na. Complaint received in SCORES by the listed company T\nb. Response to be obtained from Listed Company Within T+30\nc. If no response received, alert to Listed company in the for"
+  },
+  {
+    "question": "What does SEBI say about filing of offer document (1) an asset management company may launch a scheme?",
+    "expected_document_id": "MC-06",
+    "expected_section_number": "24",
+    "section_title": "Filing of offer document (1) An asset management company may launch a scheme:",
+    "text_preview": "(3) An asset management company or its registrar to an issue and share transfer agent shall not be liable for any action taken in good faith, on the basis of nomination made by the unitholder in accor"
+  },
+  {
+    "question": "What does SEBI say about on need for esg disclosures for supply chain public comments?",
+    "expected_document_id": "ESG-04",
+    "expected_section_number": "4.2.3.1",
+    "section_title": "On need for ESG disclosures for supply chain Public Comments",
+    "text_preview": "d. In view of the feedback on challenges in reporting for all value chain partners and considering ease of compliance, it is proposed that ESG disclosures may be introduced for top upstream and downst"
+  },
+  {
+    "question": "What does SEBI say about for orders pertaining to equity and equity related instruments?",
+    "expected_document_id": "MC-01",
+    "expected_section_number": "7.15.3",
+    "section_title": "For orders pertaining to equity and equity related instruments:",
+    "text_preview": "(d) In case of scenarios, wherein, the mutual funds are required to place certain margins /collaterals in order to execute certain transactions, the policy shall include details on how such margins / "
+  },
+  {
+    "question": "What does SEBI say about the aforesaid measurements (annualised yields) when used must be shown for last?",
+    "expected_document_id": "ADV-01",
+    "expected_section_number": "4",
+    "section_title": "The aforesaid measurements (annualised yields) when used must be shown for last",
+    "text_preview": "If the scheme has stated a benchmark in the offer document, then such benchmark or;\nGrowth funds having a minimum of 60% of their investments in equities should always be compared against BSE Sensex"
+  },
+  {
+    "question": "What does SEBI say about day refers to working day unless otherwise specified?",
+    "expected_document_id": "MC-04",
+    "expected_section_number": "2",
+    "section_title": "Day refers to working day unless otherwise specified.",
+    "text_preview": "2. If the investor’s complaint is not redressed satisfactorily, one may lodge a complaint with SEBI on SEBI’s portal, named , 'SCORES', which is a centralized web based complaints redress system. SEBI"
+  },
+  {
+    "question": "What does SEBI say about the following types of complaints shall not be dealt through scores?",
+    "expected_document_id": "INV-02",
+    "expected_section_number": "9",
+    "section_title": "The following types of complaints shall not be dealt through SCORES:",
+    "text_preview": "12. Stock Brokers and Depository Participants are not required to obtain SCORES authentication since complaints against these intermediaries shall continue to be routed through the platforms of the co"
+  },
+  {
+    "question": "What does SEBI say about the gazette of india : extraordinary [part iii—sec.4]?",
+    "expected_document_id": "MC-06",
+    "expected_section_number": "142",
+    "section_title": "THE GAZETTE OF INDIA : EXTRAORDINARY [PART III—SEC.4]",
+    "text_preview": "Provided further that the asset management company may, itself or through its subsidiaries, undertake portfolio management services and advisory services for other than broad based fund till further d"
+  },
+  {
+    "question": "What does SEBI say about background?",
+    "expected_document_id": "ESG-03",
+    "expected_section_number": "2",
+    "section_title": "Background",
+    "text_preview": "2.5 The Committee gave its recommendations in the areas of ESG Disclosures, ESG Ratings and ESG Investing. This Consultation Paper is based on the recommendations of the EAC and internal deliberations"
+  },
+  {
+    "question": "What does SEBI say about a+ rated debt securities with any one of the following features*-?",
+    "expected_document_id": "MC-03",
+    "expected_section_number": "6",
+    "section_title": "A+ rated debt securities with any one of the following features*-",
+    "text_preview": "6 A+ rated debt securities with any one of the following features*-\n7 97 Annexures to Master Circular for Mutual Funds as on March 31, 2023 TABLE 3 Instrument LIQUIDITY RISK VALUE  unlisted  bespoke"
+  },
+  {
+    "question": "What does SEBI say about last review date?",
+    "expected_document_id": "ESG-05",
+    "expected_section_number": "11.3.3",
+    "section_title": "Last review date",
+    "text_preview": "11.3.3. Last review date\n11.3.4. Summary of key drivers both qualitative (including controversies and their impact) and quantitative factors considered for arriving at the overall ESG rating\n11.3.5. P"
+  },
+  {
+    "question": "What does SEBI say about contra fund scheme should follow a contrarian investment strategy?",
+    "expected_document_id": "CAT-01",
+    "expected_section_number": "9",
+    "section_title": "Contra Fund Scheme should follow a contrarian investment strategy.",
+    "text_preview": "9 Contra Fund Scheme should follow a contrarian investment strategy.\nMinimum investment in equity & equity related instruments - 80% of total assets An open ended equity scheme following contrarian in"
+  },
+  {
+    "question": "What does SEBI say about product label shall be disclosed on?",
+    "expected_document_id": "DIS-02",
+    "expected_section_number": "3",
+    "section_title": "Product label shall be disclosed on:",
+    "text_preview": "1. The underlying securities of a scheme shall be assigned a value for each of the parameters based on which the risk-o-meter value will be calculated.\n2. For the purpose of evaluation of risk level, "
+  },
+  {
+    "question": "What does SEBI say about goods & service tax?",
+    "expected_document_id": "MC-04",
+    "expected_section_number": "151",
+    "section_title": "Goods & Service Tax:",
+    "text_preview": "Formats for Master Circular for Mutual Funds as on March 31, 2023\n152 6. STANDARD OBSERVATIONS46 A. STANDARD OBSERVATION FOR SCHEME INFORMATION DOCUMENT (SID) While filing the Statement of Additional "
+  },
+  {
+    "question": "What does SEBI say about sebi circular no. sebi/imd/cir no 18 / 198647 /2010 dated march 15, 2010?",
+    "expected_document_id": "MC-01",
+    "expected_section_number": "326",
+    "section_title": "SEBI circular No. SEBI/IMD/CIR No 18 / 198647 /2010 dated March 15, 2010",
+    "text_preview": "(B) Investment in debt instruments, having credit enhancements backed by equity shares directly or indirectly, shall have a minimum cover of 4 times considering the market value of such shares.\nAMCs m"
+  },
+  {
+    "question": "What does SEBI say about summary of or link to methodology used?",
+    "expected_document_id": "ESG-05",
+    "expected_section_number": "11.3.8",
+    "section_title": "Summary of or link to methodology used.",
+    "text_preview": "11.3.8. Summary of or link to methodology used.\n11.4. [ERPs following a Subscriber-Pays business model may share the detailed Rating Rationales/ Rating Reports, as specified in Para 11.3, only with th"
+  },
+  {
+    "question": "What does SEBI say about class c: crv <10 i?",
+    "expected_document_id": "RISK-02",
+    "expected_section_number": "3",
+    "section_title": "Class C: CRV <10 i",
+    "text_preview": "3. Class C: CRV <10 i\na. The Credit Risk Value of the scheme shall be the weighted average of the credit risk value of each instrument in the portfolio of the scheme, the weights based on their propor"
+  }
+]
